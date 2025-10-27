@@ -1,0 +1,82 @@
+INFO  09:32:46,782 - Compiling source file: C:\Users\cevu\eclipse-workspace\MJCompiler\test\program.mj
+INFO  09:32:46,849 - #2 program
+INFO  09:32:46,849 - #43 moj_prog
+INFO  09:32:46,849 - #4 const
+INFO  09:32:46,850 - #43 int
+INFO  09:32:46,850 - #43 pi
+INFO  09:32:46,851 - #5 =
+INFO  09:32:46,851 - #46 a
+INFO  09:32:46,851 - #7 ,
+INFO  09:32:46,852 - #43 g
+INFO  09:32:46,853 - #5 =
+INFO  09:32:46,853 - #44 11
+INFO  09:32:46,853 - #6 ;
+INFO  09:32:46,854 - #8 {
+INFO  09:32:46,855 - #15 void
+INFO  09:32:46,855 - #43 main
+INFO  09:32:46,856 - #10 (
+INFO  09:32:46,857 - #11 )
+INFO  09:32:46,858 - #8 {
+INFO  09:32:46,859 - #9 }
+INFO  09:32:46,859 - #9 }
+INFO  09:32:46,864 - Program(
+  ProgramName(
+   moj_prog
+  ) [ProgramName]
+  ConstVarDeclList_const(
+    ConstVarDeclList_eps(
+    ) [ConstVarDeclList_eps]
+    ConstDeclList(
+      Type(
+       int
+      ) [Type]
+      ConstDecl(
+       pi
+        Constant_char(
+         a
+        ) [Constant_char]
+      ) [ConstDecl]
+      ConstDeclMore_comma(
+        ConstDecl(
+         g
+          Constant_num(
+           11
+          ) [Constant_num]
+        ) [ConstDecl]
+        ConstDeclMore_eps(
+        ) [ConstDeclMore_eps]
+      ) [ConstDeclMore_comma]
+    ) [ConstDeclList]
+  ) [ConstVarDeclList_const]
+  MethodDeclList_repete(
+    MethodDeclList_eps(
+    ) [MethodDeclList_eps]
+    MethodDecl_var(
+      MethodRet_void(
+      ) [MethodRet_void]
+      MethodName(
+       main
+      ) [MethodName]
+      FormParList_eps(
+      ) [FormParList_eps]
+      VarDeclListRepete_eps(
+      ) [VarDeclListRepete_eps]
+      StatementList_e(
+      ) [StatementList_e]
+    ) [MethodDecl_var]
+  ) [MethodDeclList_repete]
+) [Program]
+ERROR 09:32:46,875 - Nekompatibilna dodela konstante: "pi"! na liniji 3
+INFO  09:32:46,875 - 
+
+
+INFO  09:32:46,875 - ####################################################################
+INFO  09:32:46,875 - ###################### SYMBOL_TABLE INFO ###########################
+INFO  09:32:46,875 - ####################################################################
+INFO  09:32:46,876 - 
+
+
+INFO  09:32:46,876 - ####################################################################
+INFO  09:32:46,876 - ############################## AST INFO ############################
+INFO  09:32:46,876 - ####################################################################
+ERROR 09:32:46,877 - Parsiranje je NEUSPESNO zavrseno!

@@ -1,0 +1,82 @@
+INFO  09:33:59,718 - Compiling source file: C:\Users\cevu\eclipse-workspace\MJCompiler\test\program.mj
+INFO  09:33:59,775 - #2 program
+INFO  09:33:59,775 - #43 moj_prog
+INFO  09:33:59,775 - #4 const
+INFO  09:33:59,776 - #43 int
+INFO  09:33:59,776 - #43 pi
+INFO  09:33:59,777 - #5 =
+INFO  09:33:59,777 - #46 a
+INFO  09:33:59,777 - #7 ,
+INFO  09:33:59,778 - #43 g
+INFO  09:33:59,779 - #5 =
+INFO  09:33:59,779 - #44 11
+INFO  09:33:59,779 - #6 ;
+INFO  09:33:59,780 - #8 {
+INFO  09:33:59,781 - #15 void
+INFO  09:33:59,781 - #43 main
+INFO  09:33:59,782 - #10 (
+INFO  09:33:59,783 - #11 )
+INFO  09:33:59,783 - #8 {
+INFO  09:33:59,784 - #9 }
+INFO  09:33:59,786 - #9 }
+INFO  09:33:59,791 - Program(
+  ProgramName(
+   moj_prog
+  ) [ProgramName]
+  ConstVarDeclList_const(
+    ConstVarDeclList_eps(
+    ) [ConstVarDeclList_eps]
+    ConstDeclList(
+      Type(
+       int
+      ) [Type]
+      ConstDecl(
+       pi
+        Constant_char(
+         a
+        ) [Constant_char]
+      ) [ConstDecl]
+      ConstDeclMore_comma(
+        ConstDecl(
+         g
+          Constant_num(
+           11
+          ) [Constant_num]
+        ) [ConstDecl]
+        ConstDeclMore_eps(
+        ) [ConstDeclMore_eps]
+      ) [ConstDeclMore_comma]
+    ) [ConstDeclList]
+  ) [ConstVarDeclList_const]
+  MethodDeclList_repete(
+    MethodDeclList_eps(
+    ) [MethodDeclList_eps]
+    MethodDecl_var(
+      MethodRet_void(
+      ) [MethodRet_void]
+      MethodName(
+       main
+      ) [MethodName]
+      FormParList_eps(
+      ) [FormParList_eps]
+      VarDeclListRepete_eps(
+      ) [VarDeclListRepete_eps]
+      StatementList_e(
+      ) [StatementList_e]
+    ) [MethodDecl_var]
+  ) [MethodDeclList_repete]
+) [Program]
+ERROR 09:33:59,798 - Nekompatibilna dodela u konstantu promenljivu: "pi" tipa "rs.etf.pp1.symboltable.concepts.Struct@33cb5951". na liniji 3
+INFO  09:33:59,799 - 
+
+
+INFO  09:33:59,799 - ####################################################################
+INFO  09:33:59,799 - ###################### SYMBOL_TABLE INFO ###########################
+INFO  09:33:59,799 - ####################################################################
+INFO  09:33:59,800 - 
+
+
+INFO  09:33:59,800 - ####################################################################
+INFO  09:33:59,800 - ############################## AST INFO ############################
+INFO  09:33:59,800 - ####################################################################
+ERROR 09:33:59,800 - Parsiranje je NEUSPESNO zavrseno!

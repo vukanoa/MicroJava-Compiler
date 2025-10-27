@@ -1,0 +1,135 @@
+INFO  18:29:54,425 - Compiling source file: C:\Users\cevu\eclipse-workspace\MJCompiler\test\program.mj
+INFO  18:29:54,480 - #2 program
+INFO  18:29:54,480 - #43 p
+INFO  18:29:54,480 - #8 {
+INFO  18:29:54,482 - #15 void
+INFO  18:29:54,483 - #43 main
+INFO  18:29:54,483 - #10 (
+INFO  18:29:54,484 - #11 )
+INFO  18:29:54,484 - #8 {
+INFO  18:29:54,485 - #43 a
+INFO  18:29:54,486 - #5 =
+INFO  18:29:54,487 - #43 b
+INFO  18:29:54,489 - #6 ;
+INFO  18:29:54,491 - #9 }
+INFO  18:29:54,492 - #43 int
+INFO  18:29:54,492 - #43 f
+INFO  18:29:54,492 - #10 (
+INFO  18:29:54,492 - #11 )
+INFO  18:29:54,492 - #8 {
+INFO  18:29:54,493 - #19 return
+INFO  18:29:54,493 - #45 1
+INFO  18:29:54,493 - #6 ;
+INFO  18:29:54,493 - #9 }
+INFO  18:29:54,493 - #9 }
+INFO  18:29:54,499 - Program(
+  ProgramName(
+   p
+  ) [ProgramName]
+  ConstVarDeclList_eps(
+  ) [ConstVarDeclList_eps]
+  MethodDeclList_repete(
+    MethodDeclList_repete(
+      MethodDeclList_eps(
+      ) [MethodDeclList_eps]
+      MethodDecl_var(
+        MethodRet_void(
+        ) [MethodRet_void]
+        MethodName(
+         main
+        ) [MethodName]
+        FormParList_eps(
+        ) [FormParList_eps]
+        VarDeclListRepete_eps(
+        ) [VarDeclListRepete_eps]
+        StatementList_repete(
+          StatementList_e(
+          ) [StatementList_e]
+          Statement_Designator(
+            DesignatorStatement_assign(
+              Designator(
+                DesignatorList_variable(
+                  DesignatorVariableName(
+                   a
+                  ) [DesignatorVariableName]
+                ) [DesignatorList_variable]
+              ) [Designator]
+              Assignop(
+              ) [Assignop]
+              Expr(
+                AddopTermList_term(
+                  Term(
+                    MulopFactorList_factor(
+                      Factor(
+                        Unary_eps(
+                        ) [Unary_eps]
+                        FactorOnly_des(
+                          Designator(
+                            DesignatorList_variable(
+                              DesignatorVariableName(
+                               b
+                              ) [DesignatorVariableName]
+                            ) [DesignatorList_variable]
+                          ) [Designator]
+                        ) [FactorOnly_des]
+                      ) [Factor]
+                    ) [MulopFactorList_factor]
+                  ) [Term]
+                ) [AddopTermList_term]
+              ) [Expr]
+            ) [DesignatorStatement_assign]
+          ) [Statement_Designator]
+        ) [StatementList_repete]
+      ) [MethodDecl_var]
+    ) [MethodDeclList_repete]
+    MethodDecl_var(
+      MethodRet_type(
+        Type_ident(
+         int
+        ) [Type_ident]
+      ) [MethodRet_type]
+      MethodName(
+       f
+      ) [MethodName]
+      FormParList_eps(
+      ) [FormParList_eps]
+      VarDeclListRepete_eps(
+      ) [VarDeclListRepete_eps]
+      StatementList_repete(
+        StatementList_e(
+        ) [StatementList_e]
+        Statement_return_two(
+          Expr(
+            AddopTermList_term(
+              Term(
+                MulopFactorList_factor(
+                  Factor(
+                    Unary_eps(
+                    ) [Unary_eps]
+                    FactorOnly_bool(
+                     1
+                    ) [FactorOnly_bool]
+                  ) [Factor]
+                ) [MulopFactorList_factor]
+              ) [Term]
+            ) [AddopTermList_term]
+          ) [Expr]
+        ) [Statement_return_two]
+      ) [StatementList_repete]
+    ) [MethodDecl_var]
+  ) [MethodDeclList_repete]
+) [Program]
+INFO  18:29:54,506 - Cao od Program-a na liniji 1
+INFO  18:29:54,506 - 
+
+
+INFO  18:29:54,507 - ####################################################################
+INFO  18:29:54,507 - ###################### SYMBOL_TABLE INFO ###########################
+INFO  18:29:54,507 - ####################################################################
+INFO  18:29:54,507 - 
+
+
+INFO  18:29:54,507 - ####################################################################
+INFO  18:29:54,508 - ############################## AST INFO ############################
+INFO  18:29:54,508 - ####################################################################
+INFO  18:29:54,508 - Parsiranje je KOMPLETNO I USPESNO zavrseno!

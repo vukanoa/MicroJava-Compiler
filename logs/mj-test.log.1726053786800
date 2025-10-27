@@ -1,0 +1,1346 @@
+INFO  13:21:52,171 - Compiling source file: C:\Users\cevu\eclipse-workspace\MJCompiler\test\program.mj
+INFO  13:21:52,231 - #2 program
+INFO  13:21:52,232 - #43 TestIf
+INFO  13:21:52,232 - #43 bool
+INFO  13:21:52,233 - #43 ibool
+INFO  13:21:52,234 - #6 ;
+INFO  13:21:52,235 - #8 {
+INFO  13:21:52,236 - #43 int
+INFO  13:21:52,237 - #43 sum
+INFO  13:21:52,237 - #10 (
+INFO  13:21:52,238 - #43 int
+INFO  13:21:52,238 - #43 z
+INFO  13:21:52,238 - #7 ,
+INFO  13:21:52,239 - #43 int
+INFO  13:21:52,239 - #43 d
+INFO  13:21:52,239 - #11 )
+INFO  13:21:52,240 - #8 {
+INFO  13:21:52,241 - #19 return
+INFO  13:21:52,242 - #43 z
+INFO  13:21:52,243 - #35 +
+INFO  13:21:52,245 - #43 d
+INFO  13:21:52,247 - #6 ;
+INFO  13:21:52,247 - #9 }
+INFO  13:21:52,248 - #43 int
+INFO  13:21:52,249 - #43 inkrement
+INFO  13:21:52,249 - #10 (
+INFO  13:21:52,249 - #43 int
+INFO  13:21:52,249 - #43 a
+INFO  13:21:52,249 - #7 ,
+INFO  13:21:52,249 - #43 int
+INFO  13:21:52,250 - #43 inc
+INFO  13:21:52,250 - #11 )
+INFO  13:21:52,250 - #43 int
+INFO  13:21:52,250 - #43 pom
+INFO  13:21:52,250 - #6 ;
+INFO  13:21:52,250 - #8 {
+INFO  13:21:52,251 - #16 if
+INFO  13:21:52,251 - #10 (
+INFO  13:21:52,251 - #43 inc
+INFO  13:21:52,251 - #25 ==
+INFO  13:21:52,251 - #44 1
+INFO  13:21:52,253 - #11 )
+INFO  13:21:52,255 - #43 pom
+INFO  13:21:52,255 - #5 =
+INFO  13:21:52,255 - #44 1
+INFO  13:21:52,256 - #6 ;
+INFO  13:21:52,257 - #42 else
+INFO  13:21:52,257 - #16 if
+INFO  13:21:52,258 - #10 (
+INFO  13:21:52,258 - #43 inc
+INFO  13:21:52,258 - #25 ==
+INFO  13:21:52,258 - #44 2
+INFO  13:21:52,258 - #11 )
+INFO  13:21:52,259 - #43 pom
+INFO  13:21:52,259 - #5 =
+INFO  13:21:52,259 - #43 a
+INFO  13:21:52,259 - #6 ;
+INFO  13:21:52,259 - #19 return
+INFO  13:21:52,260 - #43 sum
+INFO  13:21:52,260 - #10 (
+INFO  13:21:52,260 - #43 a
+INFO  13:21:52,261 - #7 ,
+INFO  13:21:52,262 - #43 pom
+INFO  13:21:52,262 - #11 )
+INFO  13:21:52,264 - #6 ;
+INFO  13:21:52,264 - #9 }
+INFO  13:21:52,264 - #43 bool
+INFO  13:21:52,264 - #43 verify
+INFO  13:21:52,265 - #10 (
+INFO  13:21:52,265 - #11 )
+INFO  13:21:52,265 - #8 {
+INFO  13:21:52,266 - #21 print
+INFO  13:21:52,266 - #10 (
+INFO  13:21:52,266 - #46 v
+INFO  13:21:52,266 - #11 )
+INFO  13:21:52,266 - #6 ;
+INFO  13:21:52,266 - #19 return
+INFO  13:21:52,267 - #45 0
+INFO  13:21:52,267 - #6 ;
+INFO  13:21:52,267 - #9 }
+INFO  13:21:52,267 - #15 void
+INFO  13:21:52,267 - #43 main
+INFO  13:21:52,268 - #10 (
+INFO  13:21:52,268 - #11 )
+INFO  13:21:52,268 - #43 int
+INFO  13:21:52,268 - #43 i
+INFO  13:21:52,268 - #6 ;
+INFO  13:21:52,269 - #8 {
+INFO  13:21:52,269 - #16 if
+INFO  13:21:52,269 - #10 (
+INFO  13:21:52,269 - #44 1
+INFO  13:21:52,269 - #26 !=
+INFO  13:21:52,269 - #44 1
+INFO  13:21:52,270 - #11 )
+INFO  13:21:52,270 - #21 print
+INFO  13:21:52,270 - #10 (
+INFO  13:21:52,270 - #33 -
+INFO  13:21:52,270 - #44 6
+INFO  13:21:52,271 - #11 )
+INFO  13:21:52,271 - #6 ;
+INFO  13:21:52,271 - #42 else
+INFO  13:21:52,271 - #21 print
+INFO  13:21:52,272 - #10 (
+INFO  13:21:52,272 - #44 0
+INFO  13:21:52,272 - #11 )
+INFO  13:21:52,272 - #6 ;
+INFO  13:21:52,272 - #43 ibool
+INFO  13:21:52,272 - #5 =
+INFO  13:21:52,272 - #45 0
+INFO  13:21:52,272 - #6 ;
+INFO  13:21:52,272 - #22 for
+INFO  13:21:52,273 - #10 (
+INFO  13:21:52,286 - #43 i
+INFO  13:21:52,287 - #5 =
+INFO  13:21:52,287 - #44 0
+INFO  13:21:52,287 - #6 ;
+INFO  13:21:52,298 - #43 i
+INFO  13:21:52,308 - #29 <
+INFO  13:21:52,308 - #44 5
+INFO  13:21:52,309 - #6 ;
+INFO  13:21:52,309 - #43 i
+INFO  13:21:52,309 - #23 ++
+INFO  13:21:52,309 - #11 )
+INFO  13:21:52,320 - #8 {
+INFO  13:21:52,331 - #16 if
+INFO  13:21:52,332 - #10 (
+INFO  13:21:52,332 - #43 i
+INFO  13:21:52,332 - #25 ==
+INFO  13:21:52,332 - #44 2
+INFO  13:21:52,332 - #11 )
+INFO  13:21:52,332 - #43 ibool
+INFO  13:21:52,332 - #5 =
+INFO  13:21:52,332 - #45 1
+INFO  13:21:52,332 - #6 ;
+INFO  13:21:52,332 - #9 }
+INFO  13:21:52,332 - #43 i
+INFO  13:21:52,333 - #5 =
+INFO  13:21:52,333 - #44 3
+INFO  13:21:52,333 - #6 ;
+INFO  13:21:52,333 - #16 if
+INFO  13:21:52,333 - #10 (
+INFO  13:21:52,333 - #43 i
+INFO  13:21:52,333 - #25 ==
+INFO  13:21:52,333 - #44 2
+INFO  13:21:52,333 - #31 ||
+INFO  13:21:52,333 - #43 i
+INFO  13:21:52,334 - #30 <=
+INFO  13:21:52,334 - #44 3
+INFO  13:21:52,334 - #11 )
+INFO  13:21:52,335 - #8 {
+INFO  13:21:52,335 - #16 if
+INFO  13:21:52,335 - #10 (
+INFO  13:21:52,335 - #43 i
+INFO  13:21:52,335 - #25 ==
+INFO  13:21:52,335 - #44 4
+INFO  13:21:52,335 - #11 )
+INFO  13:21:52,335 - #21 print
+INFO  13:21:52,335 - #10 (
+INFO  13:21:52,335 - #44 5
+INFO  13:21:52,335 - #11 )
+INFO  13:21:52,335 - #6 ;
+INFO  13:21:52,335 - #42 else
+INFO  13:21:52,336 - #21 print
+INFO  13:21:52,336 - #10 (
+INFO  13:21:52,336 - #44 6
+INFO  13:21:52,336 - #11 )
+INFO  13:21:52,336 - #6 ;
+INFO  13:21:52,336 - #9 }
+INFO  13:21:52,336 - #42 else
+INFO  13:21:52,336 - #8 {
+INFO  13:21:52,336 - #16 if
+INFO  13:21:52,336 - #10 (
+INFO  13:21:52,336 - #43 i
+INFO  13:21:52,336 - #25 ==
+INFO  13:21:52,336 - #44 3
+INFO  13:21:52,337 - #11 )
+INFO  13:21:52,337 - #21 print
+INFO  13:21:52,337 - #10 (
+INFO  13:21:52,337 - #44 7
+INFO  13:21:52,337 - #11 )
+INFO  13:21:52,337 - #6 ;
+INFO  13:21:52,337 - #42 else
+INFO  13:21:52,337 - #21 print
+INFO  13:21:52,337 - #10 (
+INFO  13:21:52,337 - #44 8
+INFO  13:21:52,337 - #11 )
+INFO  13:21:52,337 - #6 ;
+INFO  13:21:52,337 - #9 }
+INFO  13:21:52,337 - #16 if
+INFO  13:21:52,338 - #10 (
+INFO  13:21:52,338 - #43 i
+INFO  13:21:52,338 - #25 ==
+INFO  13:21:52,338 - #44 3
+INFO  13:21:52,338 - #32 &&
+INFO  13:21:52,338 - #43 verify
+INFO  13:21:52,338 - #10 (
+INFO  13:21:52,338 - #11 )
+INFO  13:21:52,338 - #11 )
+INFO  13:21:52,338 - #21 print
+INFO  13:21:52,339 - #10 (
+INFO  13:21:52,339 - #33 -
+INFO  13:21:52,339 - #44 4
+INFO  13:21:52,339 - #11 )
+INFO  13:21:52,339 - #6 ;
+INFO  13:21:52,339 - #42 else
+INFO  13:21:52,339 - #21 print
+INFO  13:21:52,339 - #10 (
+INFO  13:21:52,339 - #44 4
+INFO  13:21:52,339 - #11 )
+INFO  13:21:52,339 - #6 ;
+INFO  13:21:52,339 - #9 }
+INFO  13:21:52,339 - #9 }
+INFO  13:21:52,352 - Program(
+  ProgramName(
+   TestIf
+  ) [ProgramName]
+  ConstVarDeclList_var(
+    ConstVarDeclList_eps(
+    ) [ConstVarDeclList_eps]
+    VarDeclList(
+      Type(
+       bool
+      ) [Type]
+      VarDecl_ident(
+       ibool
+      ) [VarDecl_ident]
+      VarDeclMore_eps(
+      ) [VarDeclMore_eps]
+    ) [VarDeclList]
+  ) [ConstVarDeclList_var]
+  MethodDeclList_repete(
+    MethodDeclList_repete(
+      MethodDeclList_repete(
+        MethodDeclList_repete(
+          MethodDeclList_eps(
+          ) [MethodDeclList_eps]
+          MethodDecl(
+            MethodRet_type(
+              Type(
+               int
+              ) [Type]
+            ) [MethodRet_type]
+            MethodName(
+             sum
+            ) [MethodName]
+            FormParList_repete(
+              FormPar_ident(
+                Type(
+                 int
+                ) [Type]
+               z
+              ) [FormPar_ident]
+              FormParMore_comma(
+                FormPar_ident(
+                  Type(
+                   int
+                  ) [Type]
+                 d
+                ) [FormPar_ident]
+                FormParMore_eps(
+                ) [FormParMore_eps]
+              ) [FormParMore_comma]
+            ) [FormParList_repete]
+            VarDeclListRepete_eps(
+            ) [VarDeclListRepete_eps]
+            StatementList_repete(
+              StatementList_e(
+              ) [StatementList_e]
+              Statement_return_two(
+                Expr(
+                  AddopTermList_addop_term(
+                    AddopTermList_term(
+                      Term(
+                        MulopFactorList_factor(
+                          Factor(
+                            Unary_eps(
+                            ) [Unary_eps]
+                            FactorOnly_des(
+                              Designator_variable(
+                               z
+                              ) [Designator_variable]
+                            ) [FactorOnly_des]
+                          ) [Factor]
+                        ) [MulopFactorList_factor]
+                      ) [Term]
+                    ) [AddopTermList_term]
+                    Addop_plus(
+                    ) [Addop_plus]
+                    Term(
+                      MulopFactorList_factor(
+                        Factor(
+                          Unary_eps(
+                          ) [Unary_eps]
+                          FactorOnly_des(
+                            Designator_variable(
+                             d
+                            ) [Designator_variable]
+                          ) [FactorOnly_des]
+                        ) [Factor]
+                      ) [MulopFactorList_factor]
+                    ) [Term]
+                  ) [AddopTermList_addop_term]
+                ) [Expr]
+              ) [Statement_return_two]
+            ) [StatementList_repete]
+          ) [MethodDecl]
+        ) [MethodDeclList_repete]
+        MethodDecl(
+          MethodRet_type(
+            Type(
+             int
+            ) [Type]
+          ) [MethodRet_type]
+          MethodName(
+           inkrement
+          ) [MethodName]
+          FormParList_repete(
+            FormPar_ident(
+              Type(
+               int
+              ) [Type]
+             a
+            ) [FormPar_ident]
+            FormParMore_comma(
+              FormPar_ident(
+                Type(
+                 int
+                ) [Type]
+               inc
+              ) [FormPar_ident]
+              FormParMore_eps(
+              ) [FormParMore_eps]
+            ) [FormParMore_comma]
+          ) [FormParList_repete]
+          VarDeclListRepete_repete(
+            VarDeclListRepete_eps(
+            ) [VarDeclListRepete_eps]
+            VarDeclList(
+              Type(
+               int
+              ) [Type]
+              VarDecl_ident(
+               pom
+              ) [VarDecl_ident]
+              VarDeclMore_eps(
+              ) [VarDeclMore_eps]
+            ) [VarDeclList]
+          ) [VarDeclListRepete_repete]
+          StatementList_repete(
+            StatementList_repete(
+              StatementList_e(
+              ) [StatementList_e]
+              Statement_if(
+                Condition(
+                  CondTermList_only(
+                    CondTerm(
+                      CondFactList_only(
+                        CondFact_expr_relop_expr(
+                          Expr(
+                            AddopTermList_term(
+                              Term(
+                                MulopFactorList_factor(
+                                  Factor(
+                                    Unary_eps(
+                                    ) [Unary_eps]
+                                    FactorOnly_des(
+                                      Designator_variable(
+                                       inc
+                                      ) [Designator_variable]
+                                    ) [FactorOnly_des]
+                                  ) [Factor]
+                                ) [MulopFactorList_factor]
+                              ) [Term]
+                            ) [AddopTermList_term]
+                          ) [Expr]
+                          Relop_equal(
+                          ) [Relop_equal]
+                          Expr(
+                            AddopTermList_term(
+                              Term(
+                                MulopFactorList_factor(
+                                  Factor(
+                                    Unary_eps(
+                                    ) [Unary_eps]
+                                    FactorOnly_num(
+                                     1
+                                    ) [FactorOnly_num]
+                                  ) [Factor]
+                                ) [MulopFactorList_factor]
+                              ) [Term]
+                            ) [AddopTermList_term]
+                          ) [Expr]
+                        ) [CondFact_expr_relop_expr]
+                      ) [CondFactList_only]
+                    ) [CondTerm]
+                  ) [CondTermList_only]
+                ) [Condition]
+                Statement_Designator(
+                  DesignatorStatement_assign(
+                    Designator_variable(
+                     pom
+                    ) [Designator_variable]
+                    Assignop(
+                    ) [Assignop]
+                    Expr(
+                      AddopTermList_term(
+                        Term(
+                          MulopFactorList_factor(
+                            Factor(
+                              Unary_eps(
+                              ) [Unary_eps]
+                              FactorOnly_num(
+                               1
+                              ) [FactorOnly_num]
+                            ) [Factor]
+                          ) [MulopFactorList_factor]
+                        ) [Term]
+                      ) [AddopTermList_term]
+                    ) [Expr]
+                  ) [DesignatorStatement_assign]
+                ) [Statement_Designator]
+                ElseOption_else(
+                  Else(
+                  ) [Else]
+                  Statement_if(
+                    Condition(
+                      CondTermList_only(
+                        CondTerm(
+                          CondFactList_only(
+                            CondFact_expr_relop_expr(
+                              Expr(
+                                AddopTermList_term(
+                                  Term(
+                                    MulopFactorList_factor(
+                                      Factor(
+                                        Unary_eps(
+                                        ) [Unary_eps]
+                                        FactorOnly_des(
+                                          Designator_variable(
+                                           inc
+                                          ) [Designator_variable]
+                                        ) [FactorOnly_des]
+                                      ) [Factor]
+                                    ) [MulopFactorList_factor]
+                                  ) [Term]
+                                ) [AddopTermList_term]
+                              ) [Expr]
+                              Relop_equal(
+                              ) [Relop_equal]
+                              Expr(
+                                AddopTermList_term(
+                                  Term(
+                                    MulopFactorList_factor(
+                                      Factor(
+                                        Unary_eps(
+                                        ) [Unary_eps]
+                                        FactorOnly_num(
+                                         2
+                                        ) [FactorOnly_num]
+                                      ) [Factor]
+                                    ) [MulopFactorList_factor]
+                                  ) [Term]
+                                ) [AddopTermList_term]
+                              ) [Expr]
+                            ) [CondFact_expr_relop_expr]
+                          ) [CondFactList_only]
+                        ) [CondTerm]
+                      ) [CondTermList_only]
+                    ) [Condition]
+                    Statement_Designator(
+                      DesignatorStatement_assign(
+                        Designator_variable(
+                         pom
+                        ) [Designator_variable]
+                        Assignop(
+                        ) [Assignop]
+                        Expr(
+                          AddopTermList_term(
+                            Term(
+                              MulopFactorList_factor(
+                                Factor(
+                                  Unary_eps(
+                                  ) [Unary_eps]
+                                  FactorOnly_des(
+                                    Designator_variable(
+                                     a
+                                    ) [Designator_variable]
+                                  ) [FactorOnly_des]
+                                ) [Factor]
+                              ) [MulopFactorList_factor]
+                            ) [Term]
+                          ) [AddopTermList_term]
+                        ) [Expr]
+                      ) [DesignatorStatement_assign]
+                    ) [Statement_Designator]
+                    ElseOption_eps(
+                    ) [ElseOption_eps]
+                  ) [Statement_if]
+                ) [ElseOption_else]
+              ) [Statement_if]
+            ) [StatementList_repete]
+            Statement_return_two(
+              Expr(
+                AddopTermList_term(
+                  Term(
+                    MulopFactorList_factor(
+                      Factor(
+                        Unary_eps(
+                        ) [Unary_eps]
+                        FactorOnly_des_actparlist(
+                          Designator_variable(
+                           sum
+                          ) [Designator_variable]
+                          ActParList_repete(
+                            ActParHelper(
+                            ) [ActParHelper]
+                            ActPar(
+                              Expr(
+                                AddopTermList_term(
+                                  Term(
+                                    MulopFactorList_factor(
+                                      Factor(
+                                        Unary_eps(
+                                        ) [Unary_eps]
+                                        FactorOnly_des(
+                                          Designator_variable(
+                                           a
+                                          ) [Designator_variable]
+                                        ) [FactorOnly_des]
+                                      ) [Factor]
+                                    ) [MulopFactorList_factor]
+                                  ) [Term]
+                                ) [AddopTermList_term]
+                              ) [Expr]
+                            ) [ActPar]
+                            ActParMore_comma(
+                              ActPar(
+                                Expr(
+                                  AddopTermList_term(
+                                    Term(
+                                      MulopFactorList_factor(
+                                        Factor(
+                                          Unary_eps(
+                                          ) [Unary_eps]
+                                          FactorOnly_des(
+                                            Designator_variable(
+                                             pom
+                                            ) [Designator_variable]
+                                          ) [FactorOnly_des]
+                                        ) [Factor]
+                                      ) [MulopFactorList_factor]
+                                    ) [Term]
+                                  ) [AddopTermList_term]
+                                ) [Expr]
+                              ) [ActPar]
+                              ActParMore_eps(
+                              ) [ActParMore_eps]
+                            ) [ActParMore_comma]
+                          ) [ActParList_repete]
+                        ) [FactorOnly_des_actparlist]
+                      ) [Factor]
+                    ) [MulopFactorList_factor]
+                  ) [Term]
+                ) [AddopTermList_term]
+              ) [Expr]
+            ) [Statement_return_two]
+          ) [StatementList_repete]
+        ) [MethodDecl]
+      ) [MethodDeclList_repete]
+      MethodDecl(
+        MethodRet_type(
+          Type(
+           bool
+          ) [Type]
+        ) [MethodRet_type]
+        MethodName(
+         verify
+        ) [MethodName]
+        FormParList_eps(
+        ) [FormParList_eps]
+        VarDeclListRepete_eps(
+        ) [VarDeclListRepete_eps]
+        StatementList_repete(
+          StatementList_repete(
+            StatementList_e(
+            ) [StatementList_e]
+            Statement_print_one(
+              Expr(
+                AddopTermList_term(
+                  Term(
+                    MulopFactorList_factor(
+                      Factor(
+                        Unary_eps(
+                        ) [Unary_eps]
+                        FactorOnly_char(
+                         v
+                        ) [FactorOnly_char]
+                      ) [Factor]
+                    ) [MulopFactorList_factor]
+                  ) [Term]
+                ) [AddopTermList_term]
+              ) [Expr]
+            ) [Statement_print_one]
+          ) [StatementList_repete]
+          Statement_return_two(
+            Expr(
+              AddopTermList_term(
+                Term(
+                  MulopFactorList_factor(
+                    Factor(
+                      Unary_eps(
+                      ) [Unary_eps]
+                      FactorOnly_bool(
+                       0
+                      ) [FactorOnly_bool]
+                    ) [Factor]
+                  ) [MulopFactorList_factor]
+                ) [Term]
+              ) [AddopTermList_term]
+            ) [Expr]
+          ) [Statement_return_two]
+        ) [StatementList_repete]
+      ) [MethodDecl]
+    ) [MethodDeclList_repete]
+    MethodDecl(
+      MethodRet_void(
+      ) [MethodRet_void]
+      MethodName(
+       main
+      ) [MethodName]
+      FormParList_eps(
+      ) [FormParList_eps]
+      VarDeclListRepete_repete(
+        VarDeclListRepete_eps(
+        ) [VarDeclListRepete_eps]
+        VarDeclList(
+          Type(
+           int
+          ) [Type]
+          VarDecl_ident(
+           i
+          ) [VarDecl_ident]
+          VarDeclMore_eps(
+          ) [VarDeclMore_eps]
+        ) [VarDeclList]
+      ) [VarDeclListRepete_repete]
+      StatementList_repete(
+        StatementList_repete(
+          StatementList_repete(
+            StatementList_repete(
+              StatementList_repete(
+                StatementList_repete(
+                  StatementList_e(
+                  ) [StatementList_e]
+                  Statement_if(
+                    Condition(
+                      CondTermList_only(
+                        CondTerm(
+                          CondFactList_only(
+                            CondFact_expr_relop_expr(
+                              Expr(
+                                AddopTermList_term(
+                                  Term(
+                                    MulopFactorList_factor(
+                                      Factor(
+                                        Unary_eps(
+                                        ) [Unary_eps]
+                                        FactorOnly_num(
+                                         1
+                                        ) [FactorOnly_num]
+                                      ) [Factor]
+                                    ) [MulopFactorList_factor]
+                                  ) [Term]
+                                ) [AddopTermList_term]
+                              ) [Expr]
+                              Relop_notequal(
+                              ) [Relop_notequal]
+                              Expr(
+                                AddopTermList_term(
+                                  Term(
+                                    MulopFactorList_factor(
+                                      Factor(
+                                        Unary_eps(
+                                        ) [Unary_eps]
+                                        FactorOnly_num(
+                                         1
+                                        ) [FactorOnly_num]
+                                      ) [Factor]
+                                    ) [MulopFactorList_factor]
+                                  ) [Term]
+                                ) [AddopTermList_term]
+                              ) [Expr]
+                            ) [CondFact_expr_relop_expr]
+                          ) [CondFactList_only]
+                        ) [CondTerm]
+                      ) [CondTermList_only]
+                    ) [Condition]
+                    Statement_print_one(
+                      Expr(
+                        AddopTermList_term(
+                          Term(
+                            MulopFactorList_factor(
+                              Factor(
+                                Unary_minus(
+                                ) [Unary_minus]
+                                FactorOnly_num(
+                                 6
+                                ) [FactorOnly_num]
+                              ) [Factor]
+                            ) [MulopFactorList_factor]
+                          ) [Term]
+                        ) [AddopTermList_term]
+                      ) [Expr]
+                    ) [Statement_print_one]
+                    ElseOption_else(
+                      Else(
+                      ) [Else]
+                      Statement_print_one(
+                        Expr(
+                          AddopTermList_term(
+                            Term(
+                              MulopFactorList_factor(
+                                Factor(
+                                  Unary_eps(
+                                  ) [Unary_eps]
+                                  FactorOnly_num(
+                                   0
+                                  ) [FactorOnly_num]
+                                ) [Factor]
+                              ) [MulopFactorList_factor]
+                            ) [Term]
+                          ) [AddopTermList_term]
+                        ) [Expr]
+                      ) [Statement_print_one]
+                    ) [ElseOption_else]
+                  ) [Statement_if]
+                ) [StatementList_repete]
+                Statement_Designator(
+                  DesignatorStatement_assign(
+                    Designator_variable(
+                     ibool
+                    ) [Designator_variable]
+                    Assignop(
+                    ) [Assignop]
+                    Expr(
+                      AddopTermList_term(
+                        Term(
+                          MulopFactorList_factor(
+                            Factor(
+                              Unary_eps(
+                              ) [Unary_eps]
+                              FactorOnly_bool(
+                               0
+                              ) [FactorOnly_bool]
+                            ) [Factor]
+                          ) [MulopFactorList_factor]
+                        ) [Term]
+                      ) [AddopTermList_term]
+                    ) [Expr]
+                  ) [DesignatorStatement_assign]
+                ) [Statement_Designator]
+              ) [StatementList_repete]
+              Statement_for(
+                ForNonTerminal(
+                ) [ForNonTerminal]
+                DesignatorStatementBefore_repete(
+                  DesignatorStatement_assign(
+                    Designator_variable(
+                     i
+                    ) [Designator_variable]
+                    Assignop(
+                    ) [Assignop]
+                    Expr(
+                      AddopTermList_term(
+                        Term(
+                          MulopFactorList_factor(
+                            Factor(
+                              Unary_eps(
+                              ) [Unary_eps]
+                              FactorOnly_num(
+                               0
+                              ) [FactorOnly_num]
+                            ) [Factor]
+                          ) [MulopFactorList_factor]
+                        ) [Term]
+                      ) [AddopTermList_term]
+                    ) [Expr]
+                  ) [DesignatorStatement_assign]
+                  DesignatorStatementBeforeMore_eps(
+                  ) [DesignatorStatementBeforeMore_eps]
+                ) [DesignatorStatementBefore_repete]
+                Semi(
+                ) [Semi]
+                CondFactOption_cond_fact(
+                  CondFact_expr_relop_expr(
+                    Expr(
+                      AddopTermList_term(
+                        Term(
+                          MulopFactorList_factor(
+                            Factor(
+                              Unary_eps(
+                              ) [Unary_eps]
+                              FactorOnly_des(
+                                Designator_variable(
+                                 i
+                                ) [Designator_variable]
+                              ) [FactorOnly_des]
+                            ) [Factor]
+                          ) [MulopFactorList_factor]
+                        ) [Term]
+                      ) [AddopTermList_term]
+                    ) [Expr]
+                    Relop_lt(
+                    ) [Relop_lt]
+                    Expr(
+                      AddopTermList_term(
+                        Term(
+                          MulopFactorList_factor(
+                            Factor(
+                              Unary_eps(
+                              ) [Unary_eps]
+                              FactorOnly_num(
+                               5
+                              ) [FactorOnly_num]
+                            ) [Factor]
+                          ) [MulopFactorList_factor]
+                        ) [Term]
+                      ) [AddopTermList_term]
+                    ) [Expr]
+                  ) [CondFact_expr_relop_expr]
+                ) [CondFactOption_cond_fact]
+                DesignatorStatementAfter_repete(
+                  DesignatorStatement_increment(
+                    Designator_variable(
+                     i
+                    ) [Designator_variable]
+                  ) [DesignatorStatement_increment]
+                  DesignatorStatementAfterMore_eps(
+                  ) [DesignatorStatementAfterMore_eps]
+                ) [DesignatorStatementAfter_repete]
+                Rparen(
+                ) [Rparen]
+                Statement_stmts(
+                  StatementList_repete(
+                    StatementList_e(
+                    ) [StatementList_e]
+                    Statement_if(
+                      Condition(
+                        CondTermList_only(
+                          CondTerm(
+                            CondFactList_only(
+                              CondFact_expr_relop_expr(
+                                Expr(
+                                  AddopTermList_term(
+                                    Term(
+                                      MulopFactorList_factor(
+                                        Factor(
+                                          Unary_eps(
+                                          ) [Unary_eps]
+                                          FactorOnly_des(
+                                            Designator_variable(
+                                             i
+                                            ) [Designator_variable]
+                                          ) [FactorOnly_des]
+                                        ) [Factor]
+                                      ) [MulopFactorList_factor]
+                                    ) [Term]
+                                  ) [AddopTermList_term]
+                                ) [Expr]
+                                Relop_equal(
+                                ) [Relop_equal]
+                                Expr(
+                                  AddopTermList_term(
+                                    Term(
+                                      MulopFactorList_factor(
+                                        Factor(
+                                          Unary_eps(
+                                          ) [Unary_eps]
+                                          FactorOnly_num(
+                                           2
+                                          ) [FactorOnly_num]
+                                        ) [Factor]
+                                      ) [MulopFactorList_factor]
+                                    ) [Term]
+                                  ) [AddopTermList_term]
+                                ) [Expr]
+                              ) [CondFact_expr_relop_expr]
+                            ) [CondFactList_only]
+                          ) [CondTerm]
+                        ) [CondTermList_only]
+                      ) [Condition]
+                      Statement_Designator(
+                        DesignatorStatement_assign(
+                          Designator_variable(
+                           ibool
+                          ) [Designator_variable]
+                          Assignop(
+                          ) [Assignop]
+                          Expr(
+                            AddopTermList_term(
+                              Term(
+                                MulopFactorList_factor(
+                                  Factor(
+                                    Unary_eps(
+                                    ) [Unary_eps]
+                                    FactorOnly_bool(
+                                     1
+                                    ) [FactorOnly_bool]
+                                  ) [Factor]
+                                ) [MulopFactorList_factor]
+                              ) [Term]
+                            ) [AddopTermList_term]
+                          ) [Expr]
+                        ) [DesignatorStatement_assign]
+                      ) [Statement_Designator]
+                      ElseOption_eps(
+                      ) [ElseOption_eps]
+                    ) [Statement_if]
+                  ) [StatementList_repete]
+                ) [Statement_stmts]
+              ) [Statement_for]
+            ) [StatementList_repete]
+            Statement_Designator(
+              DesignatorStatement_assign(
+                Designator_variable(
+                 i
+                ) [Designator_variable]
+                Assignop(
+                ) [Assignop]
+                Expr(
+                  AddopTermList_term(
+                    Term(
+                      MulopFactorList_factor(
+                        Factor(
+                          Unary_eps(
+                          ) [Unary_eps]
+                          FactorOnly_num(
+                           3
+                          ) [FactorOnly_num]
+                        ) [Factor]
+                      ) [MulopFactorList_factor]
+                    ) [Term]
+                  ) [AddopTermList_term]
+                ) [Expr]
+              ) [DesignatorStatement_assign]
+            ) [Statement_Designator]
+          ) [StatementList_repete]
+          Statement_if(
+            Condition(
+              CondTermList_or(
+                CondTermList_only(
+                  CondTerm(
+                    CondFactList_only(
+                      CondFact_expr_relop_expr(
+                        Expr(
+                          AddopTermList_term(
+                            Term(
+                              MulopFactorList_factor(
+                                Factor(
+                                  Unary_eps(
+                                  ) [Unary_eps]
+                                  FactorOnly_des(
+                                    Designator_variable(
+                                     i
+                                    ) [Designator_variable]
+                                  ) [FactorOnly_des]
+                                ) [Factor]
+                              ) [MulopFactorList_factor]
+                            ) [Term]
+                          ) [AddopTermList_term]
+                        ) [Expr]
+                        Relop_equal(
+                        ) [Relop_equal]
+                        Expr(
+                          AddopTermList_term(
+                            Term(
+                              MulopFactorList_factor(
+                                Factor(
+                                  Unary_eps(
+                                  ) [Unary_eps]
+                                  FactorOnly_num(
+                                   2
+                                  ) [FactorOnly_num]
+                                ) [Factor]
+                              ) [MulopFactorList_factor]
+                            ) [Term]
+                          ) [AddopTermList_term]
+                        ) [Expr]
+                      ) [CondFact_expr_relop_expr]
+                    ) [CondFactList_only]
+                  ) [CondTerm]
+                ) [CondTermList_only]
+                CondTerm(
+                  CondFactList_only(
+                    CondFact_expr_relop_expr(
+                      Expr(
+                        AddopTermList_term(
+                          Term(
+                            MulopFactorList_factor(
+                              Factor(
+                                Unary_eps(
+                                ) [Unary_eps]
+                                FactorOnly_des(
+                                  Designator_variable(
+                                   i
+                                  ) [Designator_variable]
+                                ) [FactorOnly_des]
+                              ) [Factor]
+                            ) [MulopFactorList_factor]
+                          ) [Term]
+                        ) [AddopTermList_term]
+                      ) [Expr]
+                      Relop_le(
+                      ) [Relop_le]
+                      Expr(
+                        AddopTermList_term(
+                          Term(
+                            MulopFactorList_factor(
+                              Factor(
+                                Unary_eps(
+                                ) [Unary_eps]
+                                FactorOnly_num(
+                                 3
+                                ) [FactorOnly_num]
+                              ) [Factor]
+                            ) [MulopFactorList_factor]
+                          ) [Term]
+                        ) [AddopTermList_term]
+                      ) [Expr]
+                    ) [CondFact_expr_relop_expr]
+                  ) [CondFactList_only]
+                ) [CondTerm]
+              ) [CondTermList_or]
+            ) [Condition]
+            Statement_stmts(
+              StatementList_repete(
+                StatementList_e(
+                ) [StatementList_e]
+                Statement_if(
+                  Condition(
+                    CondTermList_only(
+                      CondTerm(
+                        CondFactList_only(
+                          CondFact_expr_relop_expr(
+                            Expr(
+                              AddopTermList_term(
+                                Term(
+                                  MulopFactorList_factor(
+                                    Factor(
+                                      Unary_eps(
+                                      ) [Unary_eps]
+                                      FactorOnly_des(
+                                        Designator_variable(
+                                         i
+                                        ) [Designator_variable]
+                                      ) [FactorOnly_des]
+                                    ) [Factor]
+                                  ) [MulopFactorList_factor]
+                                ) [Term]
+                              ) [AddopTermList_term]
+                            ) [Expr]
+                            Relop_equal(
+                            ) [Relop_equal]
+                            Expr(
+                              AddopTermList_term(
+                                Term(
+                                  MulopFactorList_factor(
+                                    Factor(
+                                      Unary_eps(
+                                      ) [Unary_eps]
+                                      FactorOnly_num(
+                                       4
+                                      ) [FactorOnly_num]
+                                    ) [Factor]
+                                  ) [MulopFactorList_factor]
+                                ) [Term]
+                              ) [AddopTermList_term]
+                            ) [Expr]
+                          ) [CondFact_expr_relop_expr]
+                        ) [CondFactList_only]
+                      ) [CondTerm]
+                    ) [CondTermList_only]
+                  ) [Condition]
+                  Statement_print_one(
+                    Expr(
+                      AddopTermList_term(
+                        Term(
+                          MulopFactorList_factor(
+                            Factor(
+                              Unary_eps(
+                              ) [Unary_eps]
+                              FactorOnly_num(
+                               5
+                              ) [FactorOnly_num]
+                            ) [Factor]
+                          ) [MulopFactorList_factor]
+                        ) [Term]
+                      ) [AddopTermList_term]
+                    ) [Expr]
+                  ) [Statement_print_one]
+                  ElseOption_else(
+                    Else(
+                    ) [Else]
+                    Statement_print_one(
+                      Expr(
+                        AddopTermList_term(
+                          Term(
+                            MulopFactorList_factor(
+                              Factor(
+                                Unary_eps(
+                                ) [Unary_eps]
+                                FactorOnly_num(
+                                 6
+                                ) [FactorOnly_num]
+                              ) [Factor]
+                            ) [MulopFactorList_factor]
+                          ) [Term]
+                        ) [AddopTermList_term]
+                      ) [Expr]
+                    ) [Statement_print_one]
+                  ) [ElseOption_else]
+                ) [Statement_if]
+              ) [StatementList_repete]
+            ) [Statement_stmts]
+            ElseOption_else(
+              Else(
+              ) [Else]
+              Statement_stmts(
+                StatementList_repete(
+                  StatementList_e(
+                  ) [StatementList_e]
+                  Statement_if(
+                    Condition(
+                      CondTermList_only(
+                        CondTerm(
+                          CondFactList_only(
+                            CondFact_expr_relop_expr(
+                              Expr(
+                                AddopTermList_term(
+                                  Term(
+                                    MulopFactorList_factor(
+                                      Factor(
+                                        Unary_eps(
+                                        ) [Unary_eps]
+                                        FactorOnly_des(
+                                          Designator_variable(
+                                           i
+                                          ) [Designator_variable]
+                                        ) [FactorOnly_des]
+                                      ) [Factor]
+                                    ) [MulopFactorList_factor]
+                                  ) [Term]
+                                ) [AddopTermList_term]
+                              ) [Expr]
+                              Relop_equal(
+                              ) [Relop_equal]
+                              Expr(
+                                AddopTermList_term(
+                                  Term(
+                                    MulopFactorList_factor(
+                                      Factor(
+                                        Unary_eps(
+                                        ) [Unary_eps]
+                                        FactorOnly_num(
+                                         3
+                                        ) [FactorOnly_num]
+                                      ) [Factor]
+                                    ) [MulopFactorList_factor]
+                                  ) [Term]
+                                ) [AddopTermList_term]
+                              ) [Expr]
+                            ) [CondFact_expr_relop_expr]
+                          ) [CondFactList_only]
+                        ) [CondTerm]
+                      ) [CondTermList_only]
+                    ) [Condition]
+                    Statement_print_one(
+                      Expr(
+                        AddopTermList_term(
+                          Term(
+                            MulopFactorList_factor(
+                              Factor(
+                                Unary_eps(
+                                ) [Unary_eps]
+                                FactorOnly_num(
+                                 7
+                                ) [FactorOnly_num]
+                              ) [Factor]
+                            ) [MulopFactorList_factor]
+                          ) [Term]
+                        ) [AddopTermList_term]
+                      ) [Expr]
+                    ) [Statement_print_one]
+                    ElseOption_else(
+                      Else(
+                      ) [Else]
+                      Statement_print_one(
+                        Expr(
+                          AddopTermList_term(
+                            Term(
+                              MulopFactorList_factor(
+                                Factor(
+                                  Unary_eps(
+                                  ) [Unary_eps]
+                                  FactorOnly_num(
+                                   8
+                                  ) [FactorOnly_num]
+                                ) [Factor]
+                              ) [MulopFactorList_factor]
+                            ) [Term]
+                          ) [AddopTermList_term]
+                        ) [Expr]
+                      ) [Statement_print_one]
+                    ) [ElseOption_else]
+                  ) [Statement_if]
+                ) [StatementList_repete]
+              ) [Statement_stmts]
+            ) [ElseOption_else]
+          ) [Statement_if]
+        ) [StatementList_repete]
+        Statement_if(
+          Condition(
+            CondTermList_only(
+              CondTerm(
+                CondFactList_and(
+                  CondFactList_only(
+                    CondFact_expr_relop_expr(
+                      Expr(
+                        AddopTermList_term(
+                          Term(
+                            MulopFactorList_factor(
+                              Factor(
+                                Unary_eps(
+                                ) [Unary_eps]
+                                FactorOnly_des(
+                                  Designator_variable(
+                                   i
+                                  ) [Designator_variable]
+                                ) [FactorOnly_des]
+                              ) [Factor]
+                            ) [MulopFactorList_factor]
+                          ) [Term]
+                        ) [AddopTermList_term]
+                      ) [Expr]
+                      Relop_equal(
+                      ) [Relop_equal]
+                      Expr(
+                        AddopTermList_term(
+                          Term(
+                            MulopFactorList_factor(
+                              Factor(
+                                Unary_eps(
+                                ) [Unary_eps]
+                                FactorOnly_num(
+                                 3
+                                ) [FactorOnly_num]
+                              ) [Factor]
+                            ) [MulopFactorList_factor]
+                          ) [Term]
+                        ) [AddopTermList_term]
+                      ) [Expr]
+                    ) [CondFact_expr_relop_expr]
+                  ) [CondFactList_only]
+                  CondFact_expr(
+                    Expr(
+                      AddopTermList_term(
+                        Term(
+                          MulopFactorList_factor(
+                            Factor(
+                              Unary_eps(
+                              ) [Unary_eps]
+                              FactorOnly_des_actparlist(
+                                Designator_variable(
+                                 verify
+                                ) [Designator_variable]
+                                ActParList_eps(
+                                  ActParHelper(
+                                  ) [ActParHelper]
+                                ) [ActParList_eps]
+                              ) [FactorOnly_des_actparlist]
+                            ) [Factor]
+                          ) [MulopFactorList_factor]
+                        ) [Term]
+                      ) [AddopTermList_term]
+                    ) [Expr]
+                  ) [CondFact_expr]
+                ) [CondFactList_and]
+              ) [CondTerm]
+            ) [CondTermList_only]
+          ) [Condition]
+          Statement_print_one(
+            Expr(
+              AddopTermList_term(
+                Term(
+                  MulopFactorList_factor(
+                    Factor(
+                      Unary_minus(
+                      ) [Unary_minus]
+                      FactorOnly_num(
+                       4
+                      ) [FactorOnly_num]
+                    ) [Factor]
+                  ) [MulopFactorList_factor]
+                ) [Term]
+              ) [AddopTermList_term]
+            ) [Expr]
+          ) [Statement_print_one]
+          ElseOption_else(
+            Else(
+            ) [Else]
+            Statement_print_one(
+              Expr(
+                AddopTermList_term(
+                  Term(
+                    MulopFactorList_factor(
+                      Factor(
+                        Unary_eps(
+                        ) [Unary_eps]
+                        FactorOnly_num(
+                         4
+                        ) [FactorOnly_num]
+                      ) [Factor]
+                    ) [MulopFactorList_factor]
+                  ) [Term]
+                ) [AddopTermList_term]
+              ) [Expr]
+            ) [Statement_print_one]
+          ) [ElseOption_else]
+        ) [Statement_if]
+      ) [StatementList_repete]
+    ) [MethodDecl]
+  ) [MethodDeclList_repete]
+) [Program]
+INFO  13:21:52,365 - 
+
+
+INFO  13:21:52,365 - ####################################################################
+INFO  13:21:52,365 - ###################### SYMBOL_TABLE INFO ###########################
+INFO  13:21:52,365 - ####################################################################
+INFO  13:21:52,366 - 
+
+
+INFO  13:21:52,366 - ####################################################################
+INFO  13:21:52,366 - ############################## AST INFO ############################
+INFO  13:21:52,366 - ####################################################################
+INFO  13:21:52,371 - Parsiranje i Generisanje kOda je KOMPLETNO I USPESNO zavrseno!

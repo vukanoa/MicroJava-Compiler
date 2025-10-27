@@ -1,0 +1,228 @@
+INFO  13:57:12,479 - Compiling source file: C:\Users\cevu\eclipse-workspace\MJCompiler\test\program.mj
+INFO  13:57:12,533 - #2 program
+INFO  13:57:12,533 - #43 moj_prog
+INFO  13:57:12,534 - #4 const
+INFO  13:57:12,535 - #43 int
+INFO  13:57:12,535 - #43 pi
+INFO  13:57:12,536 - #5 =
+INFO  13:57:12,536 - #44 4
+INFO  13:57:12,536 - #7 ,
+INFO  13:57:12,537 - #43 g
+INFO  13:57:12,537 - #5 =
+INFO  13:57:12,537 - #44 11
+INFO  13:57:12,537 - #6 ;
+INFO  13:57:12,538 - #43 char
+INFO  13:57:12,539 - #43 x
+INFO  13:57:12,539 - #7 ,
+INFO  13:57:12,540 - #43 y
+INFO  13:57:12,540 - #12 [
+INFO  13:57:12,540 - #13 ]
+INFO  13:57:12,540 - #7 ,
+INFO  13:57:12,540 - #43 z
+INFO  13:57:12,540 - #7 ,
+INFO  13:57:12,540 - #43 mat
+INFO  13:57:12,541 - #12 [
+INFO  13:57:12,541 - #13 ]
+INFO  13:57:12,541 - #12 [
+INFO  13:57:12,541 - #13 ]
+INFO  13:57:12,541 - #6 ;
+INFO  13:57:12,542 - #43 bool
+INFO  13:57:12,543 - #43 hihi
+INFO  13:57:12,543 - #12 [
+INFO  13:57:12,543 - #13 ]
+INFO  13:57:12,543 - #12 [
+INFO  13:57:12,543 - #13 ]
+INFO  13:57:12,544 - #6 ;
+INFO  13:57:12,544 - #8 {
+INFO  13:57:12,544 - #15 void
+INFO  13:57:12,545 - #43 main
+INFO  13:57:12,545 - #10 (
+INFO  13:57:12,546 - #11 )
+INFO  13:57:12,547 - #43 int
+INFO  13:57:12,547 - #43 a
+INFO  13:57:12,547 - #7 ,
+INFO  13:57:12,547 - #43 b
+INFO  13:57:12,547 - #12 [
+INFO  13:57:12,547 - #13 ]
+INFO  13:57:12,548 - #7 ,
+INFO  13:57:12,548 - #43 rosa
+INFO  13:57:12,548 - #12 [
+INFO  13:57:12,548 - #13 ]
+INFO  13:57:12,548 - #12 [
+INFO  13:57:12,548 - #13 ]
+INFO  13:57:12,548 - #6 ;
+INFO  13:57:12,548 - #43 int
+INFO  13:57:12,548 - #43 x
+INFO  13:57:12,549 - #6 ;
+INFO  13:57:12,549 - #43 bool
+INFO  13:57:12,549 - #43 hihi
+INFO  13:57:12,549 - #12 [
+INFO  13:57:12,549 - #13 ]
+INFO  13:57:12,549 - #6 ;
+INFO  13:57:12,549 - #43 char
+INFO  13:57:12,549 - #43 y
+INFO  13:57:12,549 - #12 [
+INFO  13:57:12,550 - #13 ]
+INFO  13:57:12,550 - #12 [
+INFO  13:57:12,550 - #13 ]
+INFO  13:57:12,550 - #6 ;
+INFO  13:57:12,550 - #8 {
+INFO  13:57:12,550 - #9 }
+INFO  13:57:12,551 - #9 }
+INFO  13:57:12,556 - Program(
+  ProgramName(
+   moj_prog
+  ) [ProgramName]
+  ConstVarDeclList_var(
+    ConstVarDeclList_var(
+      ConstVarDeclList_const(
+        ConstVarDeclList_eps(
+        ) [ConstVarDeclList_eps]
+        ConstDeclList(
+          Type(
+           int
+          ) [Type]
+          ConstDecl(
+           pi
+            Constant_num(
+             4
+            ) [Constant_num]
+          ) [ConstDecl]
+          ConstDeclMore_comma(
+            ConstDecl(
+             g
+              Constant_num(
+               11
+              ) [Constant_num]
+            ) [ConstDecl]
+            ConstDeclMore_eps(
+            ) [ConstDeclMore_eps]
+          ) [ConstDeclMore_comma]
+        ) [ConstDeclList]
+      ) [ConstVarDeclList_const]
+      VarDeclList(
+        Type(
+         char
+        ) [Type]
+        VarDecl_ident(
+         x
+        ) [VarDecl_ident]
+        VarDeclMore_comma(
+          VarDecl_ident_array(
+           y
+          ) [VarDecl_ident_array]
+          VarDeclMore_comma(
+            VarDecl_ident(
+             z
+            ) [VarDecl_ident]
+            VarDeclMore_comma(
+              VarDecl_ident_matrix(
+               mat
+              ) [VarDecl_ident_matrix]
+              VarDeclMore_eps(
+              ) [VarDeclMore_eps]
+            ) [VarDeclMore_comma]
+          ) [VarDeclMore_comma]
+        ) [VarDeclMore_comma]
+      ) [VarDeclList]
+    ) [ConstVarDeclList_var]
+    VarDeclList(
+      Type(
+       bool
+      ) [Type]
+      VarDecl_ident_matrix(
+       hihi
+      ) [VarDecl_ident_matrix]
+      VarDeclMore_eps(
+      ) [VarDeclMore_eps]
+    ) [VarDeclList]
+  ) [ConstVarDeclList_var]
+  MethodDeclList_repete(
+    MethodDeclList_eps(
+    ) [MethodDeclList_eps]
+    MethodDecl(
+      MethodRet_void(
+      ) [MethodRet_void]
+      MethodName(
+       main
+      ) [MethodName]
+      FormParList_eps(
+      ) [FormParList_eps]
+      VarDeclListRepete_repete(
+        VarDeclListRepete_repete(
+          VarDeclListRepete_repete(
+            VarDeclListRepete_repete(
+              VarDeclListRepete_eps(
+              ) [VarDeclListRepete_eps]
+              VarDeclList(
+                Type(
+                 int
+                ) [Type]
+                VarDecl_ident(
+                 a
+                ) [VarDecl_ident]
+                VarDeclMore_comma(
+                  VarDecl_ident_array(
+                   b
+                  ) [VarDecl_ident_array]
+                  VarDeclMore_comma(
+                    VarDecl_ident_matrix(
+                     rosa
+                    ) [VarDecl_ident_matrix]
+                    VarDeclMore_eps(
+                    ) [VarDeclMore_eps]
+                  ) [VarDeclMore_comma]
+                ) [VarDeclMore_comma]
+              ) [VarDeclList]
+            ) [VarDeclListRepete_repete]
+            VarDeclList(
+              Type(
+               int
+              ) [Type]
+              VarDecl_ident(
+               x
+              ) [VarDecl_ident]
+              VarDeclMore_eps(
+              ) [VarDeclMore_eps]
+            ) [VarDeclList]
+          ) [VarDeclListRepete_repete]
+          VarDeclList(
+            Type(
+             bool
+            ) [Type]
+            VarDecl_ident_array(
+             hihi
+            ) [VarDecl_ident_array]
+            VarDeclMore_eps(
+            ) [VarDeclMore_eps]
+          ) [VarDeclList]
+        ) [VarDeclListRepete_repete]
+        VarDeclList(
+          Type(
+           char
+          ) [Type]
+          VarDecl_ident_matrix(
+           y
+          ) [VarDecl_ident_matrix]
+          VarDeclMore_eps(
+          ) [VarDeclMore_eps]
+        ) [VarDeclList]
+      ) [VarDeclListRepete_repete]
+      StatementList_e(
+      ) [StatementList_e]
+    ) [MethodDecl]
+  ) [MethodDeclList_repete]
+) [Program]
+INFO  13:57:12,565 - 
+
+
+INFO  13:57:12,565 - ####################################################################
+INFO  13:57:12,566 - ###################### SYMBOL_TABLE INFO ###########################
+INFO  13:57:12,566 - ####################################################################
+INFO  13:57:12,566 - 
+
+
+INFO  13:57:12,566 - ####################################################################
+INFO  13:57:12,566 - ############################## AST INFO ############################
+INFO  13:57:12,567 - ####################################################################
+INFO  13:57:12,567 - Parsiranje je KOMPLETNO I USPESNO zavrseno!

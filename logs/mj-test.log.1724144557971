@@ -1,0 +1,142 @@
+INFO  11:01:53,520 - Compiling source file: C:\Users\cevu\eclipse-workspace\MJCompiler\test\program.mj
+INFO  11:01:53,579 - #2 program
+INFO  11:01:53,579 - #43 moj_prog
+INFO  11:01:53,579 - #4 const
+INFO  11:01:53,580 - #43 int
+INFO  11:01:53,580 - #43 pi
+INFO  11:01:53,581 - #5 =
+INFO  11:01:53,581 - #44 4
+INFO  11:01:53,581 - #7 ,
+INFO  11:01:53,582 - #43 g
+INFO  11:01:53,582 - #5 =
+INFO  11:01:53,582 - #44 11
+INFO  11:01:53,582 - #6 ;
+INFO  11:01:53,583 - #43 char
+INFO  11:01:53,584 - #43 x
+INFO  11:01:53,584 - #7 ,
+INFO  11:01:53,584 - #43 y
+INFO  11:01:53,584 - #12 [
+INFO  11:01:53,584 - #13 ]
+INFO  11:01:53,584 - #7 ,
+INFO  11:01:53,585 - #43 z
+INFO  11:01:53,585 - #7 ,
+INFO  11:01:53,585 - #43 mat
+INFO  11:01:53,585 - #12 [
+INFO  11:01:53,585 - #13 ]
+INFO  11:01:53,585 - #12 [
+INFO  11:01:53,586 - #13 ]
+INFO  11:01:53,586 - #6 ;
+INFO  11:01:53,586 - #43 bool
+INFO  11:01:53,588 - #43 hihi
+INFO  11:01:53,588 - #12 [
+INFO  11:01:53,588 - #13 ]
+INFO  11:01:53,588 - #12 [
+INFO  11:01:53,588 - #13 ]
+INFO  11:01:53,588 - #6 ;
+INFO  11:01:53,588 - #8 {
+INFO  11:01:53,588 - #15 void
+INFO  11:01:53,589 - #43 main
+INFO  11:01:53,590 - #10 (
+INFO  11:01:53,591 - #11 )
+INFO  11:01:53,591 - #8 {
+INFO  11:01:53,592 - #9 }
+INFO  11:01:53,592 - #9 }
+INFO  11:01:53,598 - Program(
+  ProgramName(
+   moj_prog
+  ) [ProgramName]
+  ConstVarDeclList_var(
+    ConstVarDeclList_var(
+      ConstVarDeclList_const(
+        ConstVarDeclList_eps(
+        ) [ConstVarDeclList_eps]
+        ConstDeclList(
+          Type(
+           int
+          ) [Type]
+          ConstDecl(
+           pi
+            Constant_num(
+             4
+            ) [Constant_num]
+          ) [ConstDecl]
+          ConstDeclMore_comma(
+            ConstDecl(
+             g
+              Constant_num(
+               11
+              ) [Constant_num]
+            ) [ConstDecl]
+            ConstDeclMore_eps(
+            ) [ConstDeclMore_eps]
+          ) [ConstDeclMore_comma]
+        ) [ConstDeclList]
+      ) [ConstVarDeclList_const]
+      VarDeclList(
+        Type(
+         char
+        ) [Type]
+        VarDecl_ident(
+         x
+        ) [VarDecl_ident]
+        VarDeclMore_comma(
+          VarDecl_ident_array(
+           y
+          ) [VarDecl_ident_array]
+          VarDeclMore_comma(
+            VarDecl_ident(
+             z
+            ) [VarDecl_ident]
+            VarDeclMore_comma(
+              VarDecl_ident_matrix(
+               mat
+              ) [VarDecl_ident_matrix]
+              VarDeclMore_eps(
+              ) [VarDeclMore_eps]
+            ) [VarDeclMore_comma]
+          ) [VarDeclMore_comma]
+        ) [VarDeclMore_comma]
+      ) [VarDeclList]
+    ) [ConstVarDeclList_var]
+    VarDeclList(
+      Type(
+       bool
+      ) [Type]
+      VarDecl_ident_matrix(
+       hihi
+      ) [VarDecl_ident_matrix]
+      VarDeclMore_eps(
+      ) [VarDeclMore_eps]
+    ) [VarDeclList]
+  ) [ConstVarDeclList_var]
+  MethodDeclList_repete(
+    MethodDeclList_eps(
+    ) [MethodDeclList_eps]
+    MethodDecl(
+      MethodRet_void(
+      ) [MethodRet_void]
+      MethodName(
+       main
+      ) [MethodName]
+      FormParList_eps(
+      ) [FormParList_eps]
+      VarDeclListRepete_eps(
+      ) [VarDeclListRepete_eps]
+      StatementList_e(
+      ) [StatementList_e]
+    ) [MethodDecl]
+  ) [MethodDeclList_repete]
+) [Program]
+INFO  11:01:53,606 - 
+
+
+INFO  11:01:53,606 - ####################################################################
+INFO  11:01:53,606 - ###################### SYMBOL_TABLE INFO ###########################
+INFO  11:01:53,606 - ####################################################################
+INFO  11:01:53,607 - 
+
+
+INFO  11:01:53,607 - ####################################################################
+INFO  11:01:53,607 - ############################## AST INFO ############################
+INFO  11:01:53,607 - ####################################################################
+INFO  11:01:53,607 - Parsiranje je KOMPLETNO I USPESNO zavrseno!

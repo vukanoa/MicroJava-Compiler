@@ -1,0 +1,156 @@
+INFO  10:01:30,632 - Compiling source file: C:\Users\cevu\eclipse-workspace\MJCompiler\test\program.mj
+INFO  10:01:30,693 - #2 program
+INFO  10:01:30,693 - #43 Vuk
+INFO  10:01:30,693 - #4 const
+INFO  10:01:30,695 - #43 int
+INFO  10:01:30,695 - #43 pi
+INFO  10:01:30,696 - #5 =
+INFO  10:01:30,696 - #44 3
+INFO  10:01:30,696 - #6 ;
+INFO  10:01:30,698 - #43 int
+INFO  10:01:30,699 - #43 x
+INFO  10:01:30,699 - #7 ,
+INFO  10:01:30,699 - #43 y
+INFO  10:01:30,699 - #12 [
+INFO  10:01:30,700 - #13 ]
+INFO  10:01:30,700 - #6 ;
+INFO  10:01:30,701 - #8 {
+INFO  10:01:30,702 - #15 void
+INFO  10:01:30,702 - #43 main
+INFO  10:01:30,703 - #10 (
+INFO  10:01:30,704 - #11 )
+INFO  10:01:30,705 - #43 int
+INFO  10:01:30,706 - #43 a
+INFO  10:01:30,706 - #7 ,
+INFO  10:01:30,706 - #43 b
+INFO  10:01:30,706 - #6 ;
+INFO  10:01:30,707 - #43 char
+INFO  10:01:30,707 - #43 carr
+INFO  10:01:30,707 - #12 [
+INFO  10:01:30,707 - #13 ]
+INFO  10:01:30,707 - #6 ;
+INFO  10:01:30,707 - #8 {
+INFO  10:01:30,707 - #21 print
+INFO  10:01:30,708 - #10 (
+INFO  10:01:30,708 - #44 1
+INFO  10:01:30,710 - #11 )
+INFO  10:01:30,712 - #6 ;
+INFO  10:01:30,712 - #9 }
+INFO  10:01:30,712 - #9 }
+INFO  10:01:30,720 - Program(
+  ProgramName(
+   Vuk
+  ) [ProgramName]
+  ConstVarDeclList_var(
+    ConstVarDeclList_const(
+      ConstVarDeclList_eps(
+      ) [ConstVarDeclList_eps]
+      ConstDeclList(
+        Type(
+         int
+        ) [Type]
+        ConstDecl(
+         pi
+          Constant_num(
+           3
+          ) [Constant_num]
+        ) [ConstDecl]
+        ConstDeclMore_eps(
+        ) [ConstDeclMore_eps]
+      ) [ConstDeclList]
+    ) [ConstVarDeclList_const]
+    VarDeclList(
+      Type(
+       int
+      ) [Type]
+      VarDecl_ident(
+       x
+      ) [VarDecl_ident]
+      VarDeclMore_comma(
+        VarDecl_ident_array(
+         y
+        ) [VarDecl_ident_array]
+        VarDeclMore_eps(
+        ) [VarDeclMore_eps]
+      ) [VarDeclMore_comma]
+    ) [VarDeclList]
+  ) [ConstVarDeclList_var]
+  MethodDeclList_repete(
+    MethodDeclList_eps(
+    ) [MethodDeclList_eps]
+    MethodDecl(
+      MethodRet_void(
+      ) [MethodRet_void]
+      MethodName(
+       main
+      ) [MethodName]
+      FormParList_eps(
+      ) [FormParList_eps]
+      VarDeclListRepete_repete(
+        VarDeclListRepete_repete(
+          VarDeclListRepete_eps(
+          ) [VarDeclListRepete_eps]
+          VarDeclList(
+            Type(
+             int
+            ) [Type]
+            VarDecl_ident(
+             a
+            ) [VarDecl_ident]
+            VarDeclMore_comma(
+              VarDecl_ident(
+               b
+              ) [VarDecl_ident]
+              VarDeclMore_eps(
+              ) [VarDeclMore_eps]
+            ) [VarDeclMore_comma]
+          ) [VarDeclList]
+        ) [VarDeclListRepete_repete]
+        VarDeclList(
+          Type(
+           char
+          ) [Type]
+          VarDecl_ident_array(
+           carr
+          ) [VarDecl_ident_array]
+          VarDeclMore_eps(
+          ) [VarDeclMore_eps]
+        ) [VarDeclList]
+      ) [VarDeclListRepete_repete]
+      StatementList_repete(
+        StatementList_e(
+        ) [StatementList_e]
+        Statement_print_one(
+          Expr(
+            AddopTermList_term(
+              Term(
+                MulopFactorList_factor(
+                  Factor(
+                    Unary_eps(
+                    ) [Unary_eps]
+                    FactorOnly_num(
+                     1
+                    ) [FactorOnly_num]
+                  ) [Factor]
+                ) [MulopFactorList_factor]
+              ) [Term]
+            ) [AddopTermList_term]
+          ) [Expr]
+        ) [Statement_print_one]
+      ) [StatementList_repete]
+    ) [MethodDecl]
+  ) [MethodDeclList_repete]
+) [Program]
+INFO  10:01:30,730 - 
+
+
+INFO  10:01:30,730 - ####################################################################
+INFO  10:01:30,730 - ###################### SYMBOL_TABLE INFO ###########################
+INFO  10:01:30,730 - ####################################################################
+INFO  10:01:30,731 - 
+
+
+INFO  10:01:30,731 - ####################################################################
+INFO  10:01:30,731 - ############################## AST INFO ############################
+INFO  10:01:30,731 - ####################################################################
+INFO  10:01:30,734 - Parsiranje je KOMPLETNO I USPESNO zavrseno!

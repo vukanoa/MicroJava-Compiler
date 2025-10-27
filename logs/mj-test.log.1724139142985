@@ -1,0 +1,82 @@
+INFO  09:13:37,081 - Compiling source file: C:\Users\cevu\eclipse-workspace\MJCompiler\test\program.mj
+INFO  09:13:37,138 - #2 program
+INFO  09:13:37,138 - #43 moj_prog
+INFO  09:13:37,138 - #4 const
+INFO  09:13:37,139 - #43 int
+INFO  09:13:37,139 - #43 pi
+INFO  09:13:37,140 - #5 =
+INFO  09:13:37,140 - #46 a
+INFO  09:13:37,140 - #7 ,
+INFO  09:13:37,141 - #43 g
+INFO  09:13:37,142 - #5 =
+INFO  09:13:37,142 - #44 11
+INFO  09:13:37,142 - #6 ;
+INFO  09:13:37,143 - #8 {
+INFO  09:13:37,144 - #15 void
+INFO  09:13:37,144 - #43 main
+INFO  09:13:37,145 - #10 (
+INFO  09:13:37,146 - #11 )
+INFO  09:13:37,147 - #8 {
+INFO  09:13:37,147 - #9 }
+INFO  09:13:37,148 - #9 }
+INFO  09:13:37,153 - Program(
+  ProgramName(
+   moj_prog
+  ) [ProgramName]
+  ConstVarDeclList_const(
+    ConstVarDeclList_eps(
+    ) [ConstVarDeclList_eps]
+    ConstDeclList(
+      Type(
+       int
+      ) [Type]
+      ConstDecl(
+       pi
+        Constant_char(
+         a
+        ) [Constant_char]
+      ) [ConstDecl]
+      ConstDeclMore_comma(
+        ConstDecl(
+         g
+          Constant_num(
+           11
+          ) [Constant_num]
+        ) [ConstDecl]
+        ConstDeclMore_eps(
+        ) [ConstDeclMore_eps]
+      ) [ConstDeclMore_comma]
+    ) [ConstDeclList]
+  ) [ConstVarDeclList_const]
+  MethodDeclList_repete(
+    MethodDeclList_eps(
+    ) [MethodDeclList_eps]
+    MethodDecl_var(
+      MethodRet_void(
+      ) [MethodRet_void]
+      MethodName(
+       main
+      ) [MethodName]
+      FormParList_eps(
+      ) [FormParList_eps]
+      VarDeclListRepete_eps(
+      ) [VarDeclListRepete_eps]
+      StatementList_e(
+      ) [StatementList_e]
+    ) [MethodDecl_var]
+  ) [MethodDeclList_repete]
+) [Program]
+ERROR 09:13:37,164 - Ne mogu da dodelim vrednost "char" tipa u "rs.etf.pp1.symboltable.concepts.Struct@33cb5951" type! na liniji 3
+INFO  09:13:37,164 - 
+
+
+INFO  09:13:37,164 - ####################################################################
+INFO  09:13:37,165 - ###################### SYMBOL_TABLE INFO ###########################
+INFO  09:13:37,165 - ####################################################################
+INFO  09:13:37,165 - 
+
+
+INFO  09:13:37,165 - ####################################################################
+INFO  09:13:37,166 - ############################## AST INFO ############################
+INFO  09:13:37,166 - ####################################################################
+ERROR 09:13:37,166 - Parsiranje je NEUSPESNO zavrseno!

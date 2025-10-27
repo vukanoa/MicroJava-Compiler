@@ -1,0 +1,179 @@
+INFO  16:02:21,090 - Compiling source file: C:\Users\cevu\eclipse-workspace\MJCompiler\test\program.mj
+INFO  16:02:21,141 - #2 program
+INFO  16:02:21,142 - #43 Vuk
+INFO  16:02:21,142 - #4 const
+INFO  16:02:21,143 - #43 int
+INFO  16:02:21,143 - #43 pi
+INFO  16:02:21,143 - #5 =
+INFO  16:02:21,144 - #44 3
+INFO  16:02:21,144 - #6 ;
+INFO  16:02:21,145 - #43 int
+INFO  16:02:21,146 - #43 x
+INFO  16:02:21,146 - #7 ,
+INFO  16:02:21,146 - #43 y
+INFO  16:02:21,146 - #12 [
+INFO  16:02:21,146 - #13 ]
+INFO  16:02:21,147 - #6 ;
+INFO  16:02:21,148 - #8 {
+INFO  16:02:21,148 - #15 void
+INFO  16:02:21,149 - #43 main
+INFO  16:02:21,150 - #10 (
+INFO  16:02:21,150 - #11 )
+INFO  16:02:21,151 - #43 int
+INFO  16:02:21,152 - #43 a
+INFO  16:02:21,152 - #7 ,
+INFO  16:02:21,153 - #43 b
+INFO  16:02:21,153 - #7 ,
+INFO  16:02:21,153 - #43 c
+INFO  16:02:21,153 - #12 [
+INFO  16:02:21,153 - #13 ]
+INFO  16:02:21,153 - #6 ;
+INFO  16:02:21,153 - #43 char
+INFO  16:02:21,153 - #43 carr
+INFO  16:02:21,154 - #12 [
+INFO  16:02:21,154 - #13 ]
+INFO  16:02:21,154 - #6 ;
+INFO  16:02:21,154 - #43 char
+INFO  16:02:21,154 - #43 mat
+INFO  16:02:21,154 - #12 [
+INFO  16:02:21,154 - #13 ]
+INFO  16:02:21,154 - #12 [
+INFO  16:02:21,154 - #13 ]
+INFO  16:02:21,155 - #6 ;
+INFO  16:02:21,155 - #8 {
+INFO  16:02:21,155 - #43 mat
+INFO  16:02:21,156 - #5 =
+INFO  16:02:21,156 - #34 new
+INFO  16:02:21,157 - #12 [
+ERROR 16:02:21,157 - 
+Sintaksna greska na liniji 11
+INFO  16:02:21,158 - #44 4
+INFO  16:02:21,158 - #13 ]
+INFO  16:02:21,158 - #12 [
+INFO  16:02:21,158 - #44 5
+INFO  16:02:21,159 - #13 ]
+INFO  16:02:21,159 - #6 ;
+INFO  16:02:21,159 - #9 }
+INFO  16:02:21,159 - #9 }
+ERROR 16:02:21,164 - Oporavljanje od greske[DesignatorStatement] - Linija: 4
+INFO  16:02:21,171 - Program(
+  ProgramName(
+   Vuk
+  ) [ProgramName]
+  ConstVarDeclList_var(
+    ConstVarDeclList_const(
+      ConstVarDeclList_eps(
+      ) [ConstVarDeclList_eps]
+      ConstDeclList(
+        Type(
+         int
+        ) [Type]
+        ConstDecl(
+         pi
+          Constant_num(
+           3
+          ) [Constant_num]
+        ) [ConstDecl]
+        ConstDeclMore_eps(
+        ) [ConstDeclMore_eps]
+      ) [ConstDeclList]
+    ) [ConstVarDeclList_const]
+    VarDeclList(
+      Type(
+       int
+      ) [Type]
+      VarDecl_ident(
+       x
+      ) [VarDecl_ident]
+      VarDeclMore_comma(
+        VarDecl_ident_array(
+         y
+        ) [VarDecl_ident_array]
+        VarDeclMore_eps(
+        ) [VarDeclMore_eps]
+      ) [VarDeclMore_comma]
+    ) [VarDeclList]
+  ) [ConstVarDeclList_var]
+  MethodDeclList_repete(
+    MethodDeclList_eps(
+    ) [MethodDeclList_eps]
+    MethodDecl(
+      MethodRet_void(
+      ) [MethodRet_void]
+      MethodName(
+       main
+      ) [MethodName]
+      FormParList_eps(
+      ) [FormParList_eps]
+      VarDeclListRepete_repete(
+        VarDeclListRepete_repete(
+          VarDeclListRepete_repete(
+            VarDeclListRepete_eps(
+            ) [VarDeclListRepete_eps]
+            VarDeclList(
+              Type(
+               int
+              ) [Type]
+              VarDecl_ident(
+               a
+              ) [VarDecl_ident]
+              VarDeclMore_comma(
+                VarDecl_ident(
+                 b
+                ) [VarDecl_ident]
+                VarDeclMore_comma(
+                  VarDecl_ident_array(
+                   c
+                  ) [VarDecl_ident_array]
+                  VarDeclMore_eps(
+                  ) [VarDeclMore_eps]
+                ) [VarDeclMore_comma]
+              ) [VarDeclMore_comma]
+            ) [VarDeclList]
+          ) [VarDeclListRepete_repete]
+          VarDeclList(
+            Type(
+             char
+            ) [Type]
+            VarDecl_ident_array(
+             carr
+            ) [VarDecl_ident_array]
+            VarDeclMore_eps(
+            ) [VarDeclMore_eps]
+          ) [VarDeclList]
+        ) [VarDeclListRepete_repete]
+        VarDeclList(
+          Type(
+           char
+          ) [Type]
+          VarDecl_ident_matrix(
+           mat
+          ) [VarDecl_ident_matrix]
+          VarDeclMore_eps(
+          ) [VarDeclMore_eps]
+        ) [VarDeclList]
+      ) [VarDeclListRepete_repete]
+      StatementList_repete(
+        StatementList_e(
+        ) [StatementList_e]
+        Statement_Designator(
+          DesignatorStatement_error(
+          ) [DesignatorStatement_error]
+        ) [Statement_Designator]
+      ) [StatementList_repete]
+    ) [MethodDecl]
+  ) [MethodDeclList_repete]
+) [Program]
+INFO  16:02:21,179 - 
+
+
+INFO  16:02:21,179 - ####################################################################
+INFO  16:02:21,179 - ###################### SYMBOL_TABLE INFO ###########################
+INFO  16:02:21,179 - ####################################################################
+INFO  16:02:21,180 - 
+
+
+INFO  16:02:21,180 - ####################################################################
+INFO  16:02:21,180 - ############################## AST INFO ############################
+INFO  16:02:21,180 - ####################################################################
+ERROR 16:02:21,181 - Parsiranje (ili Generisanje kOda) je NEUSPESNO zavrseno!

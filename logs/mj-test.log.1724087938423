@@ -1,0 +1,70 @@
+INFO  19:18:11,318 - Compiling source file: C:\Users\cevu\eclipse-workspace\MJCompiler\test\program.mj
+INFO  19:18:11,372 - #2 program
+INFO  19:18:11,372 - #43 moj_prog
+INFO  19:18:11,372 - #4 const
+INFO  19:18:11,373 - #43 moj_prog
+INFO  19:18:11,374 - #43 pi
+INFO  19:18:11,374 - #5 =
+INFO  19:18:11,374 - #44 3
+INFO  19:18:11,375 - #6 ;
+INFO  19:18:11,376 - #8 {
+INFO  19:18:11,377 - #15 void
+INFO  19:18:11,378 - #43 main
+INFO  19:18:11,378 - #10 (
+INFO  19:18:11,379 - #11 )
+INFO  19:18:11,380 - #8 {
+INFO  19:18:11,381 - #9 }
+INFO  19:18:11,381 - #9 }
+INFO  19:18:11,385 - Program(
+  ProgramName(
+   moj_prog
+  ) [ProgramName]
+  ConstVarDeclList_const(
+    ConstVarDeclList_eps(
+    ) [ConstVarDeclList_eps]
+    ConstDeclList(
+      Type(
+       moj_prog
+      ) [Type]
+      ConstDecl(
+       pi
+        Constant_num(
+         3
+        ) [Constant_num]
+      ) [ConstDecl]
+      ConstDeclMore_eps(
+      ) [ConstDeclMore_eps]
+    ) [ConstDeclList]
+  ) [ConstVarDeclList_const]
+  MethodDeclList_repete(
+    MethodDeclList_eps(
+    ) [MethodDeclList_eps]
+    MethodDecl_var(
+      MethodRet_void(
+      ) [MethodRet_void]
+      MethodName(
+       main
+      ) [MethodName]
+      FormParList_eps(
+      ) [FormParList_eps]
+      VarDeclListRepete_eps(
+      ) [VarDeclListRepete_eps]
+      StatementList_e(
+      ) [StatementList_e]
+    ) [MethodDecl_var]
+  ) [MethodDeclList_repete]
+) [Program]
+ERROR 19:18:11,395 - Tip podatka "moj_prog" NIJE adekvatan! na liniji 3
+INFO  19:18:11,395 - 
+
+
+INFO  19:18:11,395 - ####################################################################
+INFO  19:18:11,396 - ###################### SYMBOL_TABLE INFO ###########################
+INFO  19:18:11,396 - ####################################################################
+INFO  19:18:11,396 - 
+
+
+INFO  19:18:11,396 - ####################################################################
+INFO  19:18:11,397 - ############################## AST INFO ############################
+INFO  19:18:11,397 - ####################################################################
+ERROR 19:18:11,397 - Parsiranje je NEUSPESNO zavrseno!

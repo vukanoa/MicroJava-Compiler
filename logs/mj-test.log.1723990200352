@@ -1,0 +1,98 @@
+INFO  15:39:16,226 - Compiling source file: C:\Users\cevu\eclipse-workspace\MJCompiler\test\program.mj
+INFO  15:39:16,279 - #2 program
+INFO  15:39:16,280 - #45 Moj_Program
+INFO  15:39:16,280 - #4 const
+INFO  15:39:16,281 - #45 int
+INFO  15:39:16,281 - #45 pi
+INFO  15:39:16,281 - #5 =
+INFO  15:39:16,281 - #46 3
+INFO  15:39:16,281 - #6 ;
+INFO  15:39:16,283 - #4 const
+INFO  15:39:16,284 - #45 char
+INFO  15:39:16,284 - #45 chr
+INFO  15:39:16,284 - #5 =
+INFO  15:39:16,284 - #48 g
+INFO  15:39:16,284 - #6 ;
+INFO  15:39:16,284 - #4 const
+INFO  15:39:16,284 - #45 bool
+INFO  15:39:16,285 - #45 dali
+INFO  15:39:16,285 - #5 =
+INFO  15:39:16,285 - #47 1
+INFO  15:39:16,285 - #6 ;
+INFO  15:39:16,285 - #8 {
+INFO  15:39:16,285 - #15 void
+INFO  15:39:16,287 - #45 main
+INFO  15:39:16,287 - #10 (
+INFO  15:39:16,287 - #11 )
+INFO  15:39:16,288 - #8 {
+INFO  15:39:16,289 - #9 }
+INFO  15:39:16,290 - #9 }
+INFO  15:39:16,294 - Program(
+  ProgramName(
+   Moj_Program
+  ) [ProgramName]
+  ConstVarDeclList_const(
+    ConstVarDeclList_const(
+      ConstVarDeclList_const(
+        ConstVarDeclList_eps(
+        ) [ConstVarDeclList_eps]
+        ConstDeclList(
+          Type_ident(
+           int
+          ) [Type_ident]
+          ConstDecl(
+           pi
+            Constant_num(
+             3
+            ) [Constant_num]
+          ) [ConstDecl]
+          ConstDeclMore_eps(
+          ) [ConstDeclMore_eps]
+        ) [ConstDeclList]
+      ) [ConstVarDeclList_const]
+      ConstDeclList(
+        Type_ident(
+         char
+        ) [Type_ident]
+        ConstDecl(
+         chr
+          Constant_char(
+           g
+          ) [Constant_char]
+        ) [ConstDecl]
+        ConstDeclMore_eps(
+        ) [ConstDeclMore_eps]
+      ) [ConstDeclList]
+    ) [ConstVarDeclList_const]
+    ConstDeclList(
+      Type_ident(
+       bool
+      ) [Type_ident]
+      ConstDecl(
+       dali
+        Constant_bool(
+         1
+        ) [Constant_bool]
+      ) [ConstDecl]
+      ConstDeclMore_eps(
+      ) [ConstDeclMore_eps]
+    ) [ConstDeclList]
+  ) [ConstVarDeclList_const]
+  MethodDeclList_repete(
+    MethodDeclList_eps(
+    ) [MethodDeclList_eps]
+    MethodDecl_var(
+      MethodRet_void(
+      ) [MethodRet_void]
+     main
+      FormParList_eps(
+      ) [FormParList_eps]
+      VarDeclListRepete_eps(
+      ) [VarDeclListRepete_eps]
+      StatementList_e(
+      ) [StatementList_e]
+    ) [MethodDecl_var]
+  ) [MethodDeclList_repete]
+) [Program]
+INFO  15:39:16,294 - =====================================================================
+INFO  15:39:16,294 - Parsiranje je KOMPLETNO I USPESNO zavrseno!

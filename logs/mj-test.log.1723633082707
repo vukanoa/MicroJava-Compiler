@@ -1,0 +1,54 @@
+INFO  12:57:45,260 - Compiling source file: C:\Users\cevu\eclipse-workspace\MJCompiler\test\program.mj
+INFO  12:57:45,317 - #2 program
+INFO  12:57:45,318 - #43 Keske
+INFO  12:57:45,318 - #4 const
+INFO  12:57:45,319 - #43 int
+INFO  12:57:45,319 - #43 pi
+INFO  12:57:45,320 - #5 =
+INFO  12:57:45,320 - #44 3
+INFO  12:57:45,320 - #6 ;
+INFO  12:57:45,323 - #8 {
+INFO  12:57:45,324 - #15 void
+INFO  12:57:45,324 - #43 main
+INFO  12:57:45,325 - #10 (
+INFO  12:57:45,325 - #11 )
+INFO  12:57:45,326 - #8 {
+INFO  12:57:45,327 - #9 }
+INFO  12:57:45,327 - #9 }
+INFO  12:57:45,332 - Program(
+ Keske
+  NamespaceList_eps(
+  ) [NamespaceList_eps]
+  ConstVarDeclList_const(
+    ConstVarDeclList_eps(
+    ) [ConstVarDeclList_eps]
+    ConstDeclList(
+      Type_ident(
+       int
+      ) [Type_ident]
+      ConstDecl(
+       pi
+        Constant_num(
+         3
+        ) [Constant_num]
+      ) [ConstDecl]
+      ConstDeclMore_eps(
+      ) [ConstDeclMore_eps]
+    ) [ConstDeclList]
+  ) [ConstVarDeclList_const]
+  MethodDeclList_repete(
+    MethodDeclList_eps(
+    ) [MethodDeclList_eps]
+    MethodDecl_brace(
+      MethodRet_void(
+      ) [MethodRet_void]
+     main
+      FormParList_eps(
+      ) [FormParList_eps]
+      StatementList_e(
+      ) [StatementList_e]
+    ) [MethodDecl_brace]
+  ) [MethodDeclList_repete]
+) [Program]
+INFO  12:57:45,333 - =====================================================================
+INFO  12:57:45,333 - Parsiranje je KOMPLETNO I USPESNO zavrseno!

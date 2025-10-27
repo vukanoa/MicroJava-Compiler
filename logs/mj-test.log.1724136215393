@@ -1,0 +1,91 @@
+INFO  08:42:39,462 - Compiling source file: C:\Users\cevu\eclipse-workspace\MJCompiler\test\program.mj
+INFO  08:42:39,586 - #2 program
+INFO  08:42:39,586 - #43 moj_prog
+INFO  08:42:39,586 - #4 const
+INFO  08:42:39,587 - #43 int
+INFO  08:42:39,588 - #43 pi
+INFO  08:42:39,588 - #5 =
+INFO  08:42:39,588 - #44 3
+INFO  08:42:39,589 - #6 ;
+INFO  08:42:39,590 - #4 const
+INFO  08:42:39,591 - #43 int
+INFO  08:42:39,591 - #43 pi
+INFO  08:42:39,591 - #5 =
+INFO  08:42:39,592 - #44 55
+INFO  08:42:39,592 - #6 ;
+INFO  08:42:39,592 - #8 {
+INFO  08:42:39,592 - #15 void
+INFO  08:42:39,593 - #43 main
+INFO  08:42:39,593 - #10 (
+INFO  08:42:39,594 - #11 )
+INFO  08:42:39,595 - #8 {
+INFO  08:42:39,596 - #9 }
+INFO  08:42:39,597 - #9 }
+INFO  08:42:39,601 - Program(
+  ProgramName(
+   moj_prog
+  ) [ProgramName]
+  ConstVarDeclList_const(
+    ConstVarDeclList_const(
+      ConstVarDeclList_eps(
+      ) [ConstVarDeclList_eps]
+      ConstDeclList(
+        Type(
+         int
+        ) [Type]
+        ConstDecl(
+         pi
+          Constant_num(
+           3
+          ) [Constant_num]
+        ) [ConstDecl]
+        ConstDeclMore_eps(
+        ) [ConstDeclMore_eps]
+      ) [ConstDeclList]
+    ) [ConstVarDeclList_const]
+    ConstDeclList(
+      Type(
+       int
+      ) [Type]
+      ConstDecl(
+       pi
+        Constant_num(
+         55
+        ) [Constant_num]
+      ) [ConstDecl]
+      ConstDeclMore_eps(
+      ) [ConstDeclMore_eps]
+    ) [ConstDeclList]
+  ) [ConstVarDeclList_const]
+  MethodDeclList_repete(
+    MethodDeclList_eps(
+    ) [MethodDeclList_eps]
+    MethodDecl_var(
+      MethodRet_void(
+      ) [MethodRet_void]
+      MethodName(
+       main
+      ) [MethodName]
+      FormParList_eps(
+      ) [FormParList_eps]
+      VarDeclListRepete_eps(
+      ) [VarDeclListRepete_eps]
+      StatementList_e(
+      ) [StatementList_e]
+    ) [MethodDecl_var]
+  ) [MethodDeclList_repete]
+) [Program]
+ERROR 08:42:39,610 - Dvostruka definicija! Konstanta: pi na liniji 4
+INFO  08:42:39,611 - 
+
+
+INFO  08:42:39,611 - ####################################################################
+INFO  08:42:39,611 - ###################### SYMBOL_TABLE INFO ###########################
+INFO  08:42:39,611 - ####################################################################
+INFO  08:42:39,612 - 
+
+
+INFO  08:42:39,612 - ####################################################################
+INFO  08:42:39,612 - ############################## AST INFO ############################
+INFO  08:42:39,612 - ####################################################################
+ERROR 08:42:39,612 - Parsiranje je NEUSPESNO zavrseno!

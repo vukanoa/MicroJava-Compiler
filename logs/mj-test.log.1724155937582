@@ -1,0 +1,277 @@
+INFO  14:10:15,172 - Compiling source file: C:\Users\cevu\eclipse-workspace\MJCompiler\test\program.mj
+INFO  14:10:15,225 - #2 program
+INFO  14:10:15,226 - #43 moj_prog
+INFO  14:10:15,226 - #4 const
+INFO  14:10:15,227 - #43 int
+INFO  14:10:15,227 - #43 pi
+INFO  14:10:15,228 - #5 =
+INFO  14:10:15,228 - #44 4
+INFO  14:10:15,228 - #7 ,
+INFO  14:10:15,228 - #43 g
+INFO  14:10:15,229 - #5 =
+INFO  14:10:15,229 - #44 11
+INFO  14:10:15,229 - #6 ;
+INFO  14:10:15,230 - #43 char
+INFO  14:10:15,231 - #43 x
+INFO  14:10:15,231 - #7 ,
+INFO  14:10:15,231 - #43 y
+INFO  14:10:15,231 - #12 [
+INFO  14:10:15,231 - #13 ]
+INFO  14:10:15,231 - #7 ,
+INFO  14:10:15,232 - #43 z
+INFO  14:10:15,232 - #7 ,
+INFO  14:10:15,232 - #43 mat
+INFO  14:10:15,232 - #12 [
+INFO  14:10:15,233 - #13 ]
+INFO  14:10:15,233 - #12 [
+INFO  14:10:15,233 - #13 ]
+INFO  14:10:15,233 - #6 ;
+INFO  14:10:15,234 - #43 bool
+INFO  14:10:15,235 - #43 hihi
+INFO  14:10:15,235 - #12 [
+INFO  14:10:15,235 - #13 ]
+INFO  14:10:15,235 - #12 [
+INFO  14:10:15,235 - #13 ]
+INFO  14:10:15,235 - #6 ;
+INFO  14:10:15,235 - #8 {
+INFO  14:10:15,236 - #43 int
+INFO  14:10:15,236 - #43 fun
+INFO  14:10:15,236 - #10 (
+INFO  14:10:15,237 - #11 )
+INFO  14:10:15,238 - #8 {
+INFO  14:10:15,239 - #9 }
+INFO  14:10:15,239 - #15 void
+INFO  14:10:15,240 - #43 main
+INFO  14:10:15,241 - #10 (
+INFO  14:10:15,241 - #11 )
+INFO  14:10:15,241 - #43 int
+INFO  14:10:15,241 - #43 a
+INFO  14:10:15,241 - #7 ,
+INFO  14:10:15,241 - #43 b
+INFO  14:10:15,241 - #12 [
+INFO  14:10:15,241 - #13 ]
+INFO  14:10:15,242 - #7 ,
+INFO  14:10:15,242 - #43 rosa
+INFO  14:10:15,242 - #12 [
+INFO  14:10:15,242 - #13 ]
+INFO  14:10:15,242 - #12 [
+INFO  14:10:15,242 - #13 ]
+INFO  14:10:15,242 - #6 ;
+INFO  14:10:15,242 - #43 int
+INFO  14:10:15,242 - #43 x
+INFO  14:10:15,243 - #6 ;
+INFO  14:10:15,243 - #43 bool
+INFO  14:10:15,243 - #43 hihi
+INFO  14:10:15,243 - #12 [
+INFO  14:10:15,243 - #13 ]
+INFO  14:10:15,243 - #6 ;
+INFO  14:10:15,243 - #43 char
+INFO  14:10:15,243 - #43 y
+INFO  14:10:15,243 - #12 [
+INFO  14:10:15,243 - #13 ]
+INFO  14:10:15,244 - #12 [
+INFO  14:10:15,244 - #13 ]
+INFO  14:10:15,244 - #6 ;
+INFO  14:10:15,244 - #8 {
+INFO  14:10:15,244 - #9 }
+INFO  14:10:15,244 - #43 char
+INFO  14:10:15,244 - #43 fun
+INFO  14:10:15,244 - #10 (
+INFO  14:10:15,244 - #11 )
+INFO  14:10:15,244 - #8 {
+INFO  14:10:15,244 - #9 }
+INFO  14:10:15,244 - #9 }
+INFO  14:10:15,250 - Program(
+  ProgramName(
+   moj_prog
+  ) [ProgramName]
+  ConstVarDeclList_var(
+    ConstVarDeclList_var(
+      ConstVarDeclList_const(
+        ConstVarDeclList_eps(
+        ) [ConstVarDeclList_eps]
+        ConstDeclList(
+          Type(
+           int
+          ) [Type]
+          ConstDecl(
+           pi
+            Constant_num(
+             4
+            ) [Constant_num]
+          ) [ConstDecl]
+          ConstDeclMore_comma(
+            ConstDecl(
+             g
+              Constant_num(
+               11
+              ) [Constant_num]
+            ) [ConstDecl]
+            ConstDeclMore_eps(
+            ) [ConstDeclMore_eps]
+          ) [ConstDeclMore_comma]
+        ) [ConstDeclList]
+      ) [ConstVarDeclList_const]
+      VarDeclList(
+        Type(
+         char
+        ) [Type]
+        VarDecl_ident(
+         x
+        ) [VarDecl_ident]
+        VarDeclMore_comma(
+          VarDecl_ident_array(
+           y
+          ) [VarDecl_ident_array]
+          VarDeclMore_comma(
+            VarDecl_ident(
+             z
+            ) [VarDecl_ident]
+            VarDeclMore_comma(
+              VarDecl_ident_matrix(
+               mat
+              ) [VarDecl_ident_matrix]
+              VarDeclMore_eps(
+              ) [VarDeclMore_eps]
+            ) [VarDeclMore_comma]
+          ) [VarDeclMore_comma]
+        ) [VarDeclMore_comma]
+      ) [VarDeclList]
+    ) [ConstVarDeclList_var]
+    VarDeclList(
+      Type(
+       bool
+      ) [Type]
+      VarDecl_ident_matrix(
+       hihi
+      ) [VarDecl_ident_matrix]
+      VarDeclMore_eps(
+      ) [VarDeclMore_eps]
+    ) [VarDeclList]
+  ) [ConstVarDeclList_var]
+  MethodDeclList_repete(
+    MethodDeclList_repete(
+      MethodDeclList_repete(
+        MethodDeclList_eps(
+        ) [MethodDeclList_eps]
+        MethodDecl(
+          MethodRet_type(
+            Type(
+             int
+            ) [Type]
+          ) [MethodRet_type]
+          MethodName(
+           fun
+          ) [MethodName]
+          FormParList_eps(
+          ) [FormParList_eps]
+          VarDeclListRepete_eps(
+          ) [VarDeclListRepete_eps]
+          StatementList_e(
+          ) [StatementList_e]
+        ) [MethodDecl]
+      ) [MethodDeclList_repete]
+      MethodDecl(
+        MethodRet_void(
+        ) [MethodRet_void]
+        MethodName(
+         main
+        ) [MethodName]
+        FormParList_eps(
+        ) [FormParList_eps]
+        VarDeclListRepete_repete(
+          VarDeclListRepete_repete(
+            VarDeclListRepete_repete(
+              VarDeclListRepete_repete(
+                VarDeclListRepete_eps(
+                ) [VarDeclListRepete_eps]
+                VarDeclList(
+                  Type(
+                   int
+                  ) [Type]
+                  VarDecl_ident(
+                   a
+                  ) [VarDecl_ident]
+                  VarDeclMore_comma(
+                    VarDecl_ident_array(
+                     b
+                    ) [VarDecl_ident_array]
+                    VarDeclMore_comma(
+                      VarDecl_ident_matrix(
+                       rosa
+                      ) [VarDecl_ident_matrix]
+                      VarDeclMore_eps(
+                      ) [VarDeclMore_eps]
+                    ) [VarDeclMore_comma]
+                  ) [VarDeclMore_comma]
+                ) [VarDeclList]
+              ) [VarDeclListRepete_repete]
+              VarDeclList(
+                Type(
+                 int
+                ) [Type]
+                VarDecl_ident(
+                 x
+                ) [VarDecl_ident]
+                VarDeclMore_eps(
+                ) [VarDeclMore_eps]
+              ) [VarDeclList]
+            ) [VarDeclListRepete_repete]
+            VarDeclList(
+              Type(
+               bool
+              ) [Type]
+              VarDecl_ident_array(
+               hihi
+              ) [VarDecl_ident_array]
+              VarDeclMore_eps(
+              ) [VarDeclMore_eps]
+            ) [VarDeclList]
+          ) [VarDeclListRepete_repete]
+          VarDeclList(
+            Type(
+             char
+            ) [Type]
+            VarDecl_ident_matrix(
+             y
+            ) [VarDecl_ident_matrix]
+            VarDeclMore_eps(
+            ) [VarDeclMore_eps]
+          ) [VarDeclList]
+        ) [VarDeclListRepete_repete]
+        StatementList_e(
+        ) [StatementList_e]
+      ) [MethodDecl]
+    ) [MethodDeclList_repete]
+    MethodDecl(
+      MethodRet_type(
+        Type(
+         char
+        ) [Type]
+      ) [MethodRet_type]
+      MethodName(
+       fun
+      ) [MethodName]
+      FormParList_eps(
+      ) [FormParList_eps]
+      VarDeclListRepete_eps(
+      ) [VarDeclListRepete_eps]
+      StatementList_e(
+      ) [StatementList_e]
+    ) [MethodDecl]
+  ) [MethodDeclList_repete]
+) [Program]
+ERROR 14:10:15,261 - Dvostruka definicija metode "fun" na liniji 20
+INFO  14:10:15,261 - 
+
+
+INFO  14:10:15,261 - ####################################################################
+INFO  14:10:15,261 - ###################### SYMBOL_TABLE INFO ###########################
+INFO  14:10:15,261 - ####################################################################
+INFO  14:10:15,262 - 
+
+
+INFO  14:10:15,262 - ####################################################################
+INFO  14:10:15,262 - ############################## AST INFO ############################
+INFO  14:10:15,262 - ####################################################################
+ERROR 14:10:15,262 - Parsiranje je NEUSPESNO zavrseno!

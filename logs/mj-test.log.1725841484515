@@ -1,0 +1,249 @@
+INFO  02:24:19,942 - Compiling source file: C:\Users\cevu\eclipse-workspace\MJCompiler\test\program.mj
+INFO  02:24:19,999 - #2 program
+INFO  02:24:19,999 - #43 Test1
+INFO  02:24:19,999 - #8 {
+INFO  02:24:20,000 - #43 int
+INFO  02:24:20,001 - #43 f
+INFO  02:24:20,002 - #10 (
+INFO  02:24:20,003 - #11 )
+INFO  02:24:20,004 - #8 {
+INFO  02:24:20,004 - #19 return
+INFO  02:24:20,005 - #44 7
+INFO  02:24:20,006 - #6 ;
+INFO  02:24:20,009 - #9 }
+INFO  02:24:20,009 - #15 void
+INFO  02:24:20,010 - #43 main
+INFO  02:24:20,011 - #10 (
+INFO  02:24:20,011 - #11 )
+INFO  02:24:20,011 - #43 int
+INFO  02:24:20,011 - #43 a
+INFO  02:24:20,011 - #7 ,
+INFO  02:24:20,012 - #43 b
+INFO  02:24:20,012 - #7 ,
+INFO  02:24:20,012 - #43 c
+INFO  02:24:20,012 - #7 ,
+INFO  02:24:20,012 - #43 i
+INFO  02:24:20,012 - #6 ;
+INFO  02:24:20,013 - #43 int
+INFO  02:24:20,014 - #43 arr
+INFO  02:24:20,014 - #12 [
+INFO  02:24:20,014 - #13 ]
+INFO  02:24:20,014 - #6 ;
+INFO  02:24:20,015 - #43 int
+INFO  02:24:20,015 - #43 mat
+INFO  02:24:20,015 - #12 [
+INFO  02:24:20,015 - #13 ]
+INFO  02:24:20,015 - #12 [
+INFO  02:24:20,015 - #13 ]
+INFO  02:24:20,015 - #6 ;
+INFO  02:24:20,015 - #8 {
+INFO  02:24:20,016 - #43 mat
+INFO  02:24:20,016 - #5 =
+INFO  02:24:20,016 - #34 new
+INFO  02:24:20,017 - #12 [
+ERROR 02:24:20,017 - 
+Sintaksna greska na liniji 12
+INFO  02:24:20,017 - #44 4
+INFO  02:24:20,017 - #13 ]
+INFO  02:24:20,017 - #12 [
+INFO  02:24:20,018 - #44 5
+INFO  02:24:20,018 - #13 ]
+INFO  02:24:20,018 - #6 ;
+INFO  02:24:20,019 - #43 i
+INFO  02:24:20,019 - #5 =
+INFO  02:24:20,019 - #43 f
+ERROR 02:24:20,022 - Oporavljanje od greske[DesignatorStatement] - Linija: 4
+INFO  02:24:20,023 - #10 (
+INFO  02:24:20,023 - #11 )
+INFO  02:24:20,024 - #6 ;
+INFO  02:24:20,025 - #21 print
+INFO  02:24:20,025 - #10 (
+INFO  02:24:20,025 - #43 i
+INFO  02:24:20,025 - #11 )
+INFO  02:24:20,025 - #6 ;
+INFO  02:24:20,025 - #9 }
+INFO  02:24:20,026 - #9 }
+INFO  02:24:20,033 - Program(
+  ProgramName(
+   Test1
+  ) [ProgramName]
+  ConstVarDeclList_eps(
+  ) [ConstVarDeclList_eps]
+  MethodDeclList_repete(
+    MethodDeclList_repete(
+      MethodDeclList_eps(
+      ) [MethodDeclList_eps]
+      MethodDecl(
+        MethodRet_type(
+          Type(
+           int
+          ) [Type]
+        ) [MethodRet_type]
+        MethodName(
+         f
+        ) [MethodName]
+        FormParList_eps(
+        ) [FormParList_eps]
+        VarDeclListRepete_eps(
+        ) [VarDeclListRepete_eps]
+        StatementList_repete(
+          StatementList_e(
+          ) [StatementList_e]
+          Statement_return_two(
+            Expr(
+              AddopTermList_term(
+                Term(
+                  MulopFactorList_factor(
+                    Factor(
+                      Unary_eps(
+                      ) [Unary_eps]
+                      FactorOnly_num(
+                       7
+                      ) [FactorOnly_num]
+                    ) [Factor]
+                  ) [MulopFactorList_factor]
+                ) [Term]
+              ) [AddopTermList_term]
+            ) [Expr]
+          ) [Statement_return_two]
+        ) [StatementList_repete]
+      ) [MethodDecl]
+    ) [MethodDeclList_repete]
+    MethodDecl(
+      MethodRet_void(
+      ) [MethodRet_void]
+      MethodName(
+       main
+      ) [MethodName]
+      FormParList_eps(
+      ) [FormParList_eps]
+      VarDeclListRepete_repete(
+        VarDeclListRepete_repete(
+          VarDeclListRepete_repete(
+            VarDeclListRepete_eps(
+            ) [VarDeclListRepete_eps]
+            VarDeclList(
+              Type(
+               int
+              ) [Type]
+              VarDecl_ident(
+               a
+              ) [VarDecl_ident]
+              VarDeclMore_comma(
+                VarDecl_ident(
+                 b
+                ) [VarDecl_ident]
+                VarDeclMore_comma(
+                  VarDecl_ident(
+                   c
+                  ) [VarDecl_ident]
+                  VarDeclMore_comma(
+                    VarDecl_ident(
+                     i
+                    ) [VarDecl_ident]
+                    VarDeclMore_eps(
+                    ) [VarDeclMore_eps]
+                  ) [VarDeclMore_comma]
+                ) [VarDeclMore_comma]
+              ) [VarDeclMore_comma]
+            ) [VarDeclList]
+          ) [VarDeclListRepete_repete]
+          VarDeclList(
+            Type(
+             int
+            ) [Type]
+            VarDecl_ident_array(
+             arr
+            ) [VarDecl_ident_array]
+            VarDeclMore_eps(
+            ) [VarDeclMore_eps]
+          ) [VarDeclList]
+        ) [VarDeclListRepete_repete]
+        VarDeclList(
+          Type(
+           int
+          ) [Type]
+          VarDecl_ident_matrix(
+           mat
+          ) [VarDecl_ident_matrix]
+          VarDeclMore_eps(
+          ) [VarDeclMore_eps]
+        ) [VarDeclList]
+      ) [VarDeclListRepete_repete]
+      StatementList_repete(
+        StatementList_repete(
+          StatementList_repete(
+            StatementList_e(
+            ) [StatementList_e]
+            Statement_Designator(
+              DesignatorStatement_error(
+              ) [DesignatorStatement_error]
+            ) [Statement_Designator]
+          ) [StatementList_repete]
+          Statement_Designator(
+            DesignatorStatement_assign(
+              Designator_variable(
+               i
+              ) [Designator_variable]
+              Assignop(
+              ) [Assignop]
+              Expr(
+                AddopTermList_term(
+                  Term(
+                    MulopFactorList_factor(
+                      Factor(
+                        Unary_eps(
+                        ) [Unary_eps]
+                        FactorOnly_des_actparlist(
+                          Designator_variable(
+                           f
+                          ) [Designator_variable]
+                          ActParList_eps(
+                            ActParHelper(
+                            ) [ActParHelper]
+                          ) [ActParList_eps]
+                        ) [FactorOnly_des_actparlist]
+                      ) [Factor]
+                    ) [MulopFactorList_factor]
+                  ) [Term]
+                ) [AddopTermList_term]
+              ) [Expr]
+            ) [DesignatorStatement_assign]
+          ) [Statement_Designator]
+        ) [StatementList_repete]
+        Statement_print_one(
+          Expr(
+            AddopTermList_term(
+              Term(
+                MulopFactorList_factor(
+                  Factor(
+                    Unary_eps(
+                    ) [Unary_eps]
+                    FactorOnly_des(
+                      Designator_variable(
+                       i
+                      ) [Designator_variable]
+                    ) [FactorOnly_des]
+                  ) [Factor]
+                ) [MulopFactorList_factor]
+              ) [Term]
+            ) [AddopTermList_term]
+          ) [Expr]
+        ) [Statement_print_one]
+      ) [StatementList_repete]
+    ) [MethodDecl]
+  ) [MethodDeclList_repete]
+) [Program]
+INFO  02:24:20,043 - 
+
+
+INFO  02:24:20,043 - ####################################################################
+INFO  02:24:20,043 - ###################### SYMBOL_TABLE INFO ###########################
+INFO  02:24:20,044 - ####################################################################
+INFO  02:24:20,044 - 
+
+
+INFO  02:24:20,044 - ####################################################################
+INFO  02:24:20,044 - ############################## AST INFO ############################
+INFO  02:24:20,044 - ####################################################################
+ERROR 02:24:20,044 - Parsiranje (ili Generisanje kOda) je NEUSPESNO zavrseno!

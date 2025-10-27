@@ -1,0 +1,70 @@
+INFO  19:17:50,106 - Compiling source file: C:\Users\cevu\eclipse-workspace\MJCompiler\test\program.mj
+INFO  19:17:50,161 - #2 program
+INFO  19:17:50,161 - #43 moj_prog
+INFO  19:17:50,161 - #4 const
+INFO  19:17:50,162 - #43 p
+INFO  19:17:50,162 - #43 pi
+INFO  19:17:50,163 - #5 =
+INFO  19:17:50,163 - #44 3
+INFO  19:17:50,163 - #6 ;
+INFO  19:17:50,165 - #8 {
+INFO  19:17:50,165 - #15 void
+INFO  19:17:50,166 - #43 main
+INFO  19:17:50,167 - #10 (
+INFO  19:17:50,168 - #11 )
+INFO  19:17:50,168 - #8 {
+INFO  19:17:50,169 - #9 }
+INFO  19:17:50,170 - #9 }
+INFO  19:17:50,174 - Program(
+  ProgramName(
+   moj_prog
+  ) [ProgramName]
+  ConstVarDeclList_const(
+    ConstVarDeclList_eps(
+    ) [ConstVarDeclList_eps]
+    ConstDeclList(
+      Type(
+       p
+      ) [Type]
+      ConstDecl(
+       pi
+        Constant_num(
+         3
+        ) [Constant_num]
+      ) [ConstDecl]
+      ConstDeclMore_eps(
+      ) [ConstDeclMore_eps]
+    ) [ConstDeclList]
+  ) [ConstVarDeclList_const]
+  MethodDeclList_repete(
+    MethodDeclList_eps(
+    ) [MethodDeclList_eps]
+    MethodDecl_var(
+      MethodRet_void(
+      ) [MethodRet_void]
+      MethodName(
+       main
+      ) [MethodName]
+      FormParList_eps(
+      ) [FormParList_eps]
+      VarDeclListRepete_eps(
+      ) [VarDeclListRepete_eps]
+      StatementList_e(
+      ) [StatementList_e]
+    ) [MethodDecl_var]
+  ) [MethodDeclList_repete]
+) [Program]
+ERROR 19:17:50,184 - Tip podatka "p" NE postoji! na liniji 3
+INFO  19:17:50,184 - 
+
+
+INFO  19:17:50,184 - ####################################################################
+INFO  19:17:50,184 - ###################### SYMBOL_TABLE INFO ###########################
+INFO  19:17:50,184 - ####################################################################
+INFO  19:17:50,185 - 
+
+
+INFO  19:17:50,185 - ####################################################################
+INFO  19:17:50,185 - ############################## AST INFO ############################
+INFO  19:17:50,185 - ####################################################################
+ERROR 19:17:50,185 - Parsiranje je NEUSPESNO zavrseno!

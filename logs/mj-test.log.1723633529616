@@ -1,0 +1,33 @@
+INFO  13:04:45,350 - Compiling source file: C:\Users\cevu\eclipse-workspace\MJCompiler\test\program.mj
+INFO  13:04:45,404 - #2 program
+INFO  13:04:45,404 - #43 Moj_Program
+INFO  13:04:45,405 - #8 {
+INFO  13:04:45,406 - #15 void
+INFO  13:04:45,407 - #43 main
+INFO  13:04:45,407 - #10 (
+INFO  13:04:45,408 - #11 )
+INFO  13:04:45,408 - #8 {
+INFO  13:04:45,408 - #9 }
+INFO  13:04:45,409 - #9 }
+INFO  13:04:45,412 - Program(
+ Moj_Program
+  NamespaceList_eps(
+  ) [NamespaceList_eps]
+  ConstVarDeclList_eps(
+  ) [ConstVarDeclList_eps]
+  MethodDeclList_repete(
+    MethodDeclList_eps(
+    ) [MethodDeclList_eps]
+    MethodDecl_brace(
+      MethodRet_void(
+      ) [MethodRet_void]
+     main
+      FormParList_eps(
+      ) [FormParList_eps]
+      StatementList_e(
+      ) [StatementList_e]
+    ) [MethodDecl_brace]
+  ) [MethodDeclList_repete]
+) [Program]
+INFO  13:04:45,412 - =====================================================================
+INFO  13:04:45,412 - Parsiranje je KOMPLETNO I USPESNO zavrseno!

@@ -1,0 +1,69 @@
+INFO  13:05:29,626 - Compiling source file: C:\Users\cevu\eclipse-workspace\MJCompiler\test\program.mj
+INFO  13:05:29,680 - #2 program
+INFO  13:05:29,681 - #43 Moj_Program
+INFO  13:05:29,681 - #3 namespace
+INFO  13:05:29,681 - #43 sizes
+INFO  13:05:29,682 - #8 {
+INFO  13:05:29,682 - #4 const
+INFO  13:05:29,682 - #43 int
+INFO  13:05:29,682 - #43 tableSize
+INFO  13:05:29,683 - #5 =
+INFO  13:05:29,683 - #44 10
+INFO  13:05:29,683 - #6 ;
+INFO  13:05:29,684 - #8 {
+INFO  13:05:29,685 - #9 }
+INFO  13:05:29,685 - #9 }
+INFO  13:05:29,685 - #8 {
+INFO  13:05:29,686 - #15 void
+INFO  13:05:29,686 - #43 main
+INFO  13:05:29,687 - #10 (
+INFO  13:05:29,687 - #11 )
+INFO  13:05:29,688 - #8 {
+INFO  13:05:29,688 - #9 }
+INFO  13:05:29,690 - #9 }
+INFO  13:05:29,694 - Program(
+ Moj_Program
+  NamespaceList_namespace(
+    NamespaceList_eps(
+    ) [NamespaceList_eps]
+    Namespace(
+     sizes
+      ConstVarDeclList_const(
+        ConstVarDeclList_eps(
+        ) [ConstVarDeclList_eps]
+        ConstDeclList(
+          Type_ident(
+           int
+          ) [Type_ident]
+          ConstDecl(
+           tableSize
+            Constant_num(
+             10
+            ) [Constant_num]
+          ) [ConstDecl]
+          ConstDeclMore_eps(
+          ) [ConstDeclMore_eps]
+        ) [ConstDeclList]
+      ) [ConstVarDeclList_const]
+      MethodDeclList_eps(
+      ) [MethodDeclList_eps]
+    ) [Namespace]
+  ) [NamespaceList_namespace]
+  ConstVarDeclList_eps(
+  ) [ConstVarDeclList_eps]
+  MethodDeclList_repete(
+    MethodDeclList_eps(
+    ) [MethodDeclList_eps]
+    MethodDecl_brace(
+      MethodRet_void(
+      ) [MethodRet_void]
+     main
+      FormParList_eps(
+      ) [FormParList_eps]
+      StatementList_e(
+      ) [StatementList_e]
+    ) [MethodDecl_brace]
+  ) [MethodDeclList_repete]
+) [Program]
+INFO  13:05:29,694 - =====================================================================
+INFO  13:05:29,694 - Parsiranje je KOMPLETNO I USPESNO zavrseno!

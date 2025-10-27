@@ -1,0 +1,233 @@
+INFO  13:37:00,858 - Compiling source file: C:\Users\cevu\eclipse-workspace\MJCompiler\test\program.mj
+INFO  13:37:00,910 - #2 program
+INFO  13:37:00,911 - #43 moj_prog
+INFO  13:37:00,911 - #4 const
+INFO  13:37:00,912 - #43 int
+INFO  13:37:00,912 - #43 pi
+INFO  13:37:00,913 - #5 =
+INFO  13:37:00,913 - #44 4
+INFO  13:37:00,913 - #7 ,
+INFO  13:37:00,914 - #43 g
+INFO  13:37:00,914 - #5 =
+INFO  13:37:00,914 - #44 11
+INFO  13:37:00,914 - #6 ;
+INFO  13:37:00,915 - #43 char
+INFO  13:37:00,916 - #43 x
+INFO  13:37:00,916 - #7 ,
+INFO  13:37:00,917 - #43 y
+INFO  13:37:00,917 - #12 [
+INFO  13:37:00,917 - #13 ]
+INFO  13:37:00,917 - #7 ,
+INFO  13:37:00,917 - #43 z
+INFO  13:37:00,917 - #7 ,
+INFO  13:37:00,917 - #43 mat
+INFO  13:37:00,918 - #12 [
+INFO  13:37:00,918 - #13 ]
+INFO  13:37:00,918 - #12 [
+INFO  13:37:00,918 - #13 ]
+INFO  13:37:00,918 - #6 ;
+INFO  13:37:00,919 - #43 bool
+INFO  13:37:00,920 - #43 hihi
+INFO  13:37:00,920 - #12 [
+INFO  13:37:00,920 - #13 ]
+INFO  13:37:00,920 - #12 [
+INFO  13:37:00,920 - #13 ]
+INFO  13:37:00,920 - #6 ;
+INFO  13:37:00,921 - #8 {
+INFO  13:37:00,921 - #43 int
+INFO  13:37:00,921 - #43 main
+INFO  13:37:00,922 - #10 (
+INFO  13:37:00,922 - #11 )
+INFO  13:37:00,923 - #43 int
+INFO  13:37:00,924 - #43 a
+INFO  13:37:00,924 - #7 ,
+INFO  13:37:00,924 - #43 b
+INFO  13:37:00,924 - #12 [
+INFO  13:37:00,924 - #13 ]
+INFO  13:37:00,924 - #7 ,
+INFO  13:37:00,925 - #43 rosa
+INFO  13:37:00,925 - #12 [
+INFO  13:37:00,925 - #13 ]
+INFO  13:37:00,925 - #12 [
+INFO  13:37:00,925 - #13 ]
+INFO  13:37:00,925 - #6 ;
+INFO  13:37:00,925 - #43 int
+INFO  13:37:00,926 - #43 x
+INFO  13:37:00,926 - #6 ;
+INFO  13:37:00,926 - #43 bool
+INFO  13:37:00,926 - #43 hihi
+INFO  13:37:00,926 - #12 [
+INFO  13:37:00,926 - #13 ]
+INFO  13:37:00,926 - #6 ;
+INFO  13:37:00,926 - #43 char
+INFO  13:37:00,927 - #43 y
+INFO  13:37:00,927 - #12 [
+INFO  13:37:00,927 - #13 ]
+INFO  13:37:00,927 - #12 [
+INFO  13:37:00,927 - #13 ]
+INFO  13:37:00,927 - #6 ;
+INFO  13:37:00,927 - #8 {
+INFO  13:37:00,927 - #9 }
+INFO  13:37:00,928 - #9 }
+INFO  13:37:00,934 - Program(
+  ProgramName(
+   moj_prog
+  ) [ProgramName]
+  ConstVarDeclList_var(
+    ConstVarDeclList_var(
+      ConstVarDeclList_const(
+        ConstVarDeclList_eps(
+        ) [ConstVarDeclList_eps]
+        ConstDeclList(
+          Type(
+           int
+          ) [Type]
+          ConstDecl(
+           pi
+            Constant_num(
+             4
+            ) [Constant_num]
+          ) [ConstDecl]
+          ConstDeclMore_comma(
+            ConstDecl(
+             g
+              Constant_num(
+               11
+              ) [Constant_num]
+            ) [ConstDecl]
+            ConstDeclMore_eps(
+            ) [ConstDeclMore_eps]
+          ) [ConstDeclMore_comma]
+        ) [ConstDeclList]
+      ) [ConstVarDeclList_const]
+      VarDeclList(
+        Type(
+         char
+        ) [Type]
+        VarDecl_ident(
+         x
+        ) [VarDecl_ident]
+        VarDeclMore_comma(
+          VarDecl_ident_array(
+           y
+          ) [VarDecl_ident_array]
+          VarDeclMore_comma(
+            VarDecl_ident(
+             z
+            ) [VarDecl_ident]
+            VarDeclMore_comma(
+              VarDecl_ident_matrix(
+               mat
+              ) [VarDecl_ident_matrix]
+              VarDeclMore_eps(
+              ) [VarDeclMore_eps]
+            ) [VarDeclMore_comma]
+          ) [VarDeclMore_comma]
+        ) [VarDeclMore_comma]
+      ) [VarDeclList]
+    ) [ConstVarDeclList_var]
+    VarDeclList(
+      Type(
+       bool
+      ) [Type]
+      VarDecl_ident_matrix(
+       hihi
+      ) [VarDecl_ident_matrix]
+      VarDeclMore_eps(
+      ) [VarDeclMore_eps]
+    ) [VarDeclList]
+  ) [ConstVarDeclList_var]
+  MethodDeclList_repete(
+    MethodDeclList_eps(
+    ) [MethodDeclList_eps]
+    MethodDecl(
+      MethodRet_type(
+        Type(
+         int
+        ) [Type]
+      ) [MethodRet_type]
+      MethodName(
+       main
+      ) [MethodName]
+      FormParList_eps(
+      ) [FormParList_eps]
+      VarDeclListRepete_repete(
+        VarDeclListRepete_repete(
+          VarDeclListRepete_repete(
+            VarDeclListRepete_repete(
+              VarDeclListRepete_eps(
+              ) [VarDeclListRepete_eps]
+              VarDeclList(
+                Type(
+                 int
+                ) [Type]
+                VarDecl_ident(
+                 a
+                ) [VarDecl_ident]
+                VarDeclMore_comma(
+                  VarDecl_ident_array(
+                   b
+                  ) [VarDecl_ident_array]
+                  VarDeclMore_comma(
+                    VarDecl_ident_matrix(
+                     rosa
+                    ) [VarDecl_ident_matrix]
+                    VarDeclMore_eps(
+                    ) [VarDeclMore_eps]
+                  ) [VarDeclMore_comma]
+                ) [VarDeclMore_comma]
+              ) [VarDeclList]
+            ) [VarDeclListRepete_repete]
+            VarDeclList(
+              Type(
+               int
+              ) [Type]
+              VarDecl_ident(
+               x
+              ) [VarDecl_ident]
+              VarDeclMore_eps(
+              ) [VarDeclMore_eps]
+            ) [VarDeclList]
+          ) [VarDeclListRepete_repete]
+          VarDeclList(
+            Type(
+             bool
+            ) [Type]
+            VarDecl_ident_array(
+             hihi
+            ) [VarDecl_ident_array]
+            VarDeclMore_eps(
+            ) [VarDeclMore_eps]
+          ) [VarDeclList]
+        ) [VarDeclListRepete_repete]
+        VarDeclList(
+          Type(
+           char
+          ) [Type]
+          VarDecl_ident_matrix(
+           y
+          ) [VarDecl_ident_matrix]
+          VarDeclMore_eps(
+          ) [VarDeclMore_eps]
+        ) [VarDeclList]
+      ) [VarDeclListRepete_repete]
+      StatementList_e(
+      ) [StatementList_e]
+    ) [MethodDecl]
+  ) [MethodDeclList_repete]
+) [Program]
+ERROR 13:37:00,941 - Metoda "main" MORA biti void tipa!  na liniji 11
+ERROR 13:37:00,942 - U celom programu "main" metoda NE postoji! na liniji 1
+INFO  13:37:00,942 - 
+
+
+INFO  13:37:00,942 - ####################################################################
+INFO  13:37:00,942 - ###################### SYMBOL_TABLE INFO ###########################
+INFO  13:37:00,942 - ####################################################################
+INFO  13:37:00,943 - 
+
+
+INFO  13:37:00,943 - ####################################################################
+INFO  13:37:00,943 - ############################## AST INFO ############################
+INFO  13:37:00,943 - ####################################################################
+ERROR 13:37:00,943 - Parsiranje je NEUSPESNO zavrseno!

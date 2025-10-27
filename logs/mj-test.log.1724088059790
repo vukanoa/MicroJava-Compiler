@@ -1,0 +1,70 @@
+INFO  19:20:46,644 - Compiling source file: C:\Users\cevu\eclipse-workspace\MJCompiler\test\program.mj
+INFO  19:20:46,701 - #2 program
+INFO  19:20:46,701 - #43 moj_prog
+INFO  19:20:46,702 - #4 const
+INFO  19:20:46,703 - #43 moj_prog
+INFO  19:20:46,703 - #43 pi
+INFO  19:20:46,703 - #5 =
+INFO  19:20:46,704 - #44 3
+INFO  19:20:46,704 - #6 ;
+INFO  19:20:46,705 - #8 {
+INFO  19:20:46,706 - #15 void
+INFO  19:20:46,707 - #43 main
+INFO  19:20:46,707 - #10 (
+INFO  19:20:46,708 - #11 )
+INFO  19:20:46,709 - #8 {
+INFO  19:20:46,710 - #9 }
+INFO  19:20:46,710 - #9 }
+INFO  19:20:46,715 - Program(
+  ProgramName(
+   moj_prog
+  ) [ProgramName]
+  ConstVarDeclList_const(
+    ConstVarDeclList_eps(
+    ) [ConstVarDeclList_eps]
+    ConstDeclList(
+      Type(
+       moj_prog
+      ) [Type]
+      ConstDecl(
+       pi
+        Constant_num(
+         3
+        ) [Constant_num]
+      ) [ConstDecl]
+      ConstDeclMore_eps(
+      ) [ConstDeclMore_eps]
+    ) [ConstDeclList]
+  ) [ConstVarDeclList_const]
+  MethodDeclList_repete(
+    MethodDeclList_eps(
+    ) [MethodDeclList_eps]
+    MethodDecl_var(
+      MethodRet_void(
+      ) [MethodRet_void]
+      MethodName(
+       main
+      ) [MethodName]
+      FormParList_eps(
+      ) [FormParList_eps]
+      VarDeclListRepete_eps(
+      ) [VarDeclListRepete_eps]
+      StatementList_e(
+      ) [StatementList_e]
+    ) [MethodDecl_var]
+  ) [MethodDeclList_repete]
+) [Program]
+ERROR 19:20:46,726 - Tip podatka "moj_prog" NIJE adekvatan! (Verovatno vec postoji, ali drugog, neodgovarajuceg tipa) na liniji 3
+INFO  19:20:46,726 - 
+
+
+INFO  19:20:46,726 - ####################################################################
+INFO  19:20:46,727 - ###################### SYMBOL_TABLE INFO ###########################
+INFO  19:20:46,727 - ####################################################################
+INFO  19:20:46,727 - 
+
+
+INFO  19:20:46,727 - ####################################################################
+INFO  19:20:46,727 - ############################## AST INFO ############################
+INFO  19:20:46,728 - ####################################################################
+ERROR 19:20:46,728 - Parsiranje je NEUSPESNO zavrseno!

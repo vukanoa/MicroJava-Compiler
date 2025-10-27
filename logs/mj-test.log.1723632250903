@@ -1,0 +1,67 @@
+INFO  12:36:34,265 - Compiling source file: C:\Users\cevu\eclipse-workspace\MJCompiler\test\program.mj
+INFO  12:36:34,316 - #2 program
+INFO  12:36:34,316 - #43 Keske
+INFO  12:36:34,316 - #4 const
+INFO  12:36:34,317 - #43 int
+INFO  12:36:34,317 - #43 pi
+INFO  12:36:34,318 - #5 =
+INFO  12:36:34,318 - #44 3
+INFO  12:36:34,318 - #6 ;
+INFO  12:36:34,319 - #8 {
+INFO  12:36:34,320 - #15 void
+INFO  12:36:34,321 - #43 main
+INFO  12:36:34,321 - #10 (
+INFO  12:36:34,321 - #11 )
+INFO  12:36:34,322 - #43 int
+INFO  12:36:34,322 - #43 cao
+INFO  12:36:34,322 - #6 ;
+INFO  12:36:34,323 - #8 {
+INFO  12:36:34,323 - #9 }
+INFO  12:36:34,324 - #9 }
+INFO  12:36:34,329 - Program(
+ Keske
+  NamespaceList_eps(
+  ) [NamespaceList_eps]
+  ConstVarDeclList_const(
+    ConstVarDeclList_eps(
+    ) [ConstVarDeclList_eps]
+    ConstDeclList(
+      Type_ident(
+       int
+      ) [Type_ident]
+      ConstDecl(
+       pi
+        Constant_num(
+         3
+        ) [Constant_num]
+      ) [ConstDecl]
+      ConstDeclMore_eps(
+      ) [ConstDeclMore_eps]
+    ) [ConstDeclList]
+  ) [ConstVarDeclList_const]
+  MethodDeclList_repete(
+    MethodDeclList_eps(
+    ) [MethodDeclList_eps]
+    MethodDecl(
+      MethodRet_void(
+      ) [MethodRet_void]
+     main
+      FormParList_eps(
+      ) [FormParList_eps]
+      VarDeclList(
+        Type_ident(
+         int
+        ) [Type_ident]
+        VarDecl_ident(
+         cao
+        ) [VarDecl_ident]
+        VarDeclMore_eps(
+        ) [VarDeclMore_eps]
+      ) [VarDeclList]
+      StatementList_e(
+      ) [StatementList_e]
+    ) [MethodDecl]
+  ) [MethodDeclList_repete]
+) [Program]
+INFO  12:36:34,329 - =====================================================================
+INFO  12:36:34,329 - Parsiranje je KOMPLETNO I USPESNO zavrseno!

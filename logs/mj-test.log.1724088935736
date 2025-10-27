@@ -1,0 +1,81 @@
+INFO  19:31:33,771 - Compiling source file: C:\Users\cevu\eclipse-workspace\MJCompiler\test\program.mj
+INFO  19:31:33,836 - #2 program
+INFO  19:31:33,836 - #43 moj_prog
+INFO  19:31:33,836 - #4 const
+INFO  19:31:33,838 - #43 int
+INFO  19:31:33,838 - #43 pi
+INFO  19:31:33,839 - #5 =
+INFO  19:31:33,839 - #44 3
+INFO  19:31:33,840 - #7 ,
+INFO  19:31:33,841 - #43 pi
+INFO  19:31:33,841 - #5 =
+INFO  19:31:33,841 - #44 54
+INFO  19:31:33,841 - #6 ;
+INFO  19:31:33,842 - #8 {
+INFO  19:31:33,843 - #15 void
+INFO  19:31:33,844 - #43 main
+INFO  19:31:33,845 - #10 (
+INFO  19:31:33,846 - #11 )
+INFO  19:31:33,847 - #8 {
+INFO  19:31:33,847 - #9 }
+INFO  19:31:33,848 - #9 }
+INFO  19:31:33,854 - Program(
+  ProgramName(
+   moj_prog
+  ) [ProgramName]
+  ConstVarDeclList_const(
+    ConstVarDeclList_eps(
+    ) [ConstVarDeclList_eps]
+    ConstDeclList(
+      Type(
+       int
+      ) [Type]
+      ConstDecl(
+       pi
+        Constant_num(
+         3
+        ) [Constant_num]
+      ) [ConstDecl]
+      ConstDeclMore_comma(
+        ConstDecl(
+         pi
+          Constant_num(
+           54
+          ) [Constant_num]
+        ) [ConstDecl]
+        ConstDeclMore_eps(
+        ) [ConstDeclMore_eps]
+      ) [ConstDeclMore_comma]
+    ) [ConstDeclList]
+  ) [ConstVarDeclList_const]
+  MethodDeclList_repete(
+    MethodDeclList_eps(
+    ) [MethodDeclList_eps]
+    MethodDecl_var(
+      MethodRet_void(
+      ) [MethodRet_void]
+      MethodName(
+       main
+      ) [MethodName]
+      FormParList_eps(
+      ) [FormParList_eps]
+      VarDeclListRepete_eps(
+      ) [VarDeclListRepete_eps]
+      StatementList_e(
+      ) [StatementList_e]
+    ) [MethodDecl_var]
+  ) [MethodDeclList_repete]
+) [Program]
+INFO  19:31:33,862 - 
+
+
+INFO  19:31:33,862 - ####################################################################
+INFO  19:31:33,862 - ###################### SYMBOL_TABLE INFO ###########################
+INFO  19:31:33,862 - ####################################################################
+INFO  19:31:33,863 - 
+
+
+INFO  19:31:33,863 - ####################################################################
+INFO  19:31:33,863 - ############################## AST INFO ############################
+INFO  19:31:33,863 - ####################################################################
+INFO  19:31:33,863 - Parsiranje je KOMPLETNO I USPESNO zavrseno!

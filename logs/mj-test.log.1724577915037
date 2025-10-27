@@ -1,0 +1,178 @@
+INFO  11:24:10,548 - Compiling source file: C:\Users\cevu\eclipse-workspace\MJCompiler\test\program.mj
+INFO  11:24:10,617 - #2 program
+INFO  11:24:10,618 - #43 Vuk
+INFO  11:24:10,618 - #4 const
+INFO  11:24:10,619 - #43 int
+INFO  11:24:10,619 - #43 pi
+INFO  11:24:10,620 - #5 =
+INFO  11:24:10,620 - #44 3
+INFO  11:24:10,620 - #6 ;
+INFO  11:24:10,622 - #43 int
+INFO  11:24:10,623 - #43 x
+INFO  11:24:10,623 - #7 ,
+INFO  11:24:10,623 - #43 y
+INFO  11:24:10,623 - #12 [
+INFO  11:24:10,624 - #13 ]
+INFO  11:24:10,624 - #6 ;
+INFO  11:24:10,625 - #8 {
+INFO  11:24:10,626 - #15 void
+INFO  11:24:10,627 - #43 main
+INFO  11:24:10,628 - #10 (
+INFO  11:24:10,629 - #11 )
+INFO  11:24:10,629 - #43 int
+INFO  11:24:10,630 - #43 a
+INFO  11:24:10,651 - #7 ,
+INFO  11:24:10,651 - #43 b
+INFO  11:24:10,651 - #6 ;
+INFO  11:24:10,652 - #43 char
+INFO  11:24:10,652 - #43 carr
+INFO  11:24:10,652 - #12 [
+INFO  11:24:10,652 - #13 ]
+INFO  11:24:10,652 - #6 ;
+INFO  11:24:10,652 - #8 {
+INFO  11:24:10,652 - #21 print
+INFO  11:24:10,653 - #10 (
+INFO  11:24:10,654 - #43 carr
+INFO  11:24:10,655 - #12 [
+INFO  11:24:10,656 - #44 2
+INFO  11:24:10,656 - #13 ]
+INFO  11:24:10,658 - #11 )
+INFO  11:24:10,659 - #6 ;
+INFO  11:24:10,659 - #9 }
+INFO  11:24:10,659 - #9 }
+INFO  11:24:10,666 - Program(
+  ProgramName(
+   Vuk
+  ) [ProgramName]
+  ConstVarDeclList_var(
+    ConstVarDeclList_const(
+      ConstVarDeclList_eps(
+      ) [ConstVarDeclList_eps]
+      ConstDeclList(
+        Type(
+         int
+        ) [Type]
+        ConstDecl(
+         pi
+          Constant_num(
+           3
+          ) [Constant_num]
+        ) [ConstDecl]
+        ConstDeclMore_eps(
+        ) [ConstDeclMore_eps]
+      ) [ConstDeclList]
+    ) [ConstVarDeclList_const]
+    VarDeclList(
+      Type(
+       int
+      ) [Type]
+      VarDecl_ident(
+       x
+      ) [VarDecl_ident]
+      VarDeclMore_comma(
+        VarDecl_ident_array(
+         y
+        ) [VarDecl_ident_array]
+        VarDeclMore_eps(
+        ) [VarDeclMore_eps]
+      ) [VarDeclMore_comma]
+    ) [VarDeclList]
+  ) [ConstVarDeclList_var]
+  MethodDeclList_repete(
+    MethodDeclList_eps(
+    ) [MethodDeclList_eps]
+    MethodDecl(
+      MethodRet_void(
+      ) [MethodRet_void]
+      MethodName(
+       main
+      ) [MethodName]
+      FormParList_eps(
+      ) [FormParList_eps]
+      VarDeclListRepete_repete(
+        VarDeclListRepete_repete(
+          VarDeclListRepete_eps(
+          ) [VarDeclListRepete_eps]
+          VarDeclList(
+            Type(
+             int
+            ) [Type]
+            VarDecl_ident(
+             a
+            ) [VarDecl_ident]
+            VarDeclMore_comma(
+              VarDecl_ident(
+               b
+              ) [VarDecl_ident]
+              VarDeclMore_eps(
+              ) [VarDeclMore_eps]
+            ) [VarDeclMore_comma]
+          ) [VarDeclList]
+        ) [VarDeclListRepete_repete]
+        VarDeclList(
+          Type(
+           char
+          ) [Type]
+          VarDecl_ident_array(
+           carr
+          ) [VarDecl_ident_array]
+          VarDeclMore_eps(
+          ) [VarDeclMore_eps]
+        ) [VarDeclList]
+      ) [VarDeclListRepete_repete]
+      StatementList_repete(
+        StatementList_e(
+        ) [StatementList_e]
+        Statement_print_one(
+          Expr(
+            AddopTermList_term(
+              Term(
+                MulopFactorList_factor(
+                  Factor(
+                    Unary_eps(
+                    ) [Unary_eps]
+                    FactorOnly_des(
+                      Designator_array(
+                        DesignatorArrayMatrixName(
+                         carr
+                        ) [DesignatorArrayMatrixName]
+                        Expr(
+                          AddopTermList_term(
+                            Term(
+                              MulopFactorList_factor(
+                                Factor(
+                                  Unary_eps(
+                                  ) [Unary_eps]
+                                  FactorOnly_num(
+                                   2
+                                  ) [FactorOnly_num]
+                                ) [Factor]
+                              ) [MulopFactorList_factor]
+                            ) [Term]
+                          ) [AddopTermList_term]
+                        ) [Expr]
+                      ) [Designator_array]
+                    ) [FactorOnly_des]
+                  ) [Factor]
+                ) [MulopFactorList_factor]
+              ) [Term]
+            ) [AddopTermList_term]
+          ) [Expr]
+        ) [Statement_print_one]
+      ) [StatementList_repete]
+    ) [MethodDecl]
+  ) [MethodDeclList_repete]
+) [Program]
+INFO  11:24:10,677 - 
+
+
+INFO  11:24:10,677 - ####################################################################
+INFO  11:24:10,678 - ###################### SYMBOL_TABLE INFO ###########################
+INFO  11:24:10,678 - ####################################################################
+INFO  11:24:10,678 - 
+
+
+INFO  11:24:10,678 - ####################################################################
+INFO  11:24:10,678 - ############################## AST INFO ############################
+INFO  11:24:10,678 - ####################################################################
+INFO  11:24:10,682 - Parsiranje je KOMPLETNO I USPESNO zavrseno!

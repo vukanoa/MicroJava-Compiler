@@ -1,0 +1,69 @@
+INFO  19:18:03,832 - Compiling source file: C:\Users\cevu\eclipse-workspace\MJCompiler\test\program.mj
+INFO  19:18:03,885 - #2 program
+INFO  19:18:03,885 - #43 moj_prog
+INFO  19:18:03,885 - #4 const
+INFO  19:18:03,886 - #43 int
+INFO  19:18:03,886 - #43 pi
+INFO  19:18:03,887 - #5 =
+INFO  19:18:03,887 - #44 3
+INFO  19:18:03,887 - #6 ;
+INFO  19:18:03,889 - #8 {
+INFO  19:18:03,890 - #15 void
+INFO  19:18:03,890 - #43 main
+INFO  19:18:03,891 - #10 (
+INFO  19:18:03,892 - #11 )
+INFO  19:18:03,893 - #8 {
+INFO  19:18:03,893 - #9 }
+INFO  19:18:03,894 - #9 }
+INFO  19:18:03,897 - Program(
+  ProgramName(
+   moj_prog
+  ) [ProgramName]
+  ConstVarDeclList_const(
+    ConstVarDeclList_eps(
+    ) [ConstVarDeclList_eps]
+    ConstDeclList(
+      Type(
+       int
+      ) [Type]
+      ConstDecl(
+       pi
+        Constant_num(
+         3
+        ) [Constant_num]
+      ) [ConstDecl]
+      ConstDeclMore_eps(
+      ) [ConstDeclMore_eps]
+    ) [ConstDeclList]
+  ) [ConstVarDeclList_const]
+  MethodDeclList_repete(
+    MethodDeclList_eps(
+    ) [MethodDeclList_eps]
+    MethodDecl_var(
+      MethodRet_void(
+      ) [MethodRet_void]
+      MethodName(
+       main
+      ) [MethodName]
+      FormParList_eps(
+      ) [FormParList_eps]
+      VarDeclListRepete_eps(
+      ) [VarDeclListRepete_eps]
+      StatementList_e(
+      ) [StatementList_e]
+    ) [MethodDecl_var]
+  ) [MethodDeclList_repete]
+) [Program]
+INFO  19:18:03,905 - 
+
+
+INFO  19:18:03,906 - ####################################################################
+INFO  19:18:03,906 - ###################### SYMBOL_TABLE INFO ###########################
+INFO  19:18:03,906 - ####################################################################
+INFO  19:18:03,906 - 
+
+
+INFO  19:18:03,906 - ####################################################################
+INFO  19:18:03,907 - ############################## AST INFO ############################
+INFO  19:18:03,907 - ####################################################################
+INFO  19:18:03,907 - Parsiranje je KOMPLETNO I USPESNO zavrseno!

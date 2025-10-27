@@ -1,0 +1,56 @@
+INFO  15:29:18,910 - Compiling source file: C:\Users\cevu\eclipse-workspace\MJCompiler\test\program.mj
+INFO  15:29:18,972 - #2 program
+INFO  15:29:18,972 - #45 Moj_Program
+INFO  15:29:18,972 - #4 const
+INFO  15:29:18,973 - #45 int
+INFO  15:29:18,974 - #45 pi
+INFO  15:29:18,974 - #5 =
+INFO  15:29:18,974 - #46 3
+INFO  15:29:18,974 - #6 ;
+INFO  15:29:18,975 - #8 {
+INFO  15:29:18,976 - #15 void
+INFO  15:29:18,977 - #45 main
+INFO  15:29:18,978 - #10 (
+INFO  15:29:18,978 - #11 )
+INFO  15:29:18,978 - #8 {
+INFO  15:29:18,979 - #9 }
+INFO  15:29:18,980 - #9 }
+INFO  15:29:18,984 - Program(
+  ProgramName(
+   Moj_Program
+  ) [ProgramName]
+  ConstVarDeclList_const(
+    ConstVarDeclList_eps(
+    ) [ConstVarDeclList_eps]
+    ConstDeclList(
+      Type_ident(
+       int
+      ) [Type_ident]
+      ConstDecl(
+       pi
+        Constant_num(
+         3
+        ) [Constant_num]
+      ) [ConstDecl]
+      ConstDeclMore_eps(
+      ) [ConstDeclMore_eps]
+    ) [ConstDeclList]
+  ) [ConstVarDeclList_const]
+  MethodDeclList_repete(
+    MethodDeclList_eps(
+    ) [MethodDeclList_eps]
+    MethodDecl_var(
+      MethodRet_void(
+      ) [MethodRet_void]
+     main
+      FormParList_eps(
+      ) [FormParList_eps]
+      VarDeclListRepete_eps(
+      ) [VarDeclListRepete_eps]
+      StatementList_e(
+      ) [StatementList_e]
+    ) [MethodDecl_var]
+  ) [MethodDeclList_repete]
+) [Program]
+INFO  15:29:18,985 - =====================================================================
+INFO  15:29:18,985 - Parsiranje je KOMPLETNO I USPESNO zavrseno!
